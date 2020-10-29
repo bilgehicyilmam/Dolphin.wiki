@@ -1,0 +1,1 @@
+W3C Web Annotation Data Model (https://www.w3.org/TR/annotation-model/)
