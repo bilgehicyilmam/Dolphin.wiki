@@ -1,1 +1,0 @@
-Caution:  Review git as a project management system and make sure you under-stand it well.

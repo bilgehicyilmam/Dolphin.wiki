@@ -1,0 +1,86 @@
+# What is Git?
+
+Git is a free and open-sourced distributed version control system that records the entire version history of the software development process. It saves the changes made to the project as a new version, so it allows us to check out all the versions of the project files. It allows keeping track of versions of code, undoing any changes, and collaborate with other people.
+
+Since it's a distributed version control system, the history of the project is not saved in a central place. It can be reached from all developer's computers, allowing them to make changes or check out the full history of the project.
+
+Version control system records every modification on the code in a database so that developers can compare earlier versions and return the source code to the original state. That's why it is quite helpful to fix the mistakes in the code. Besides, it is possible to see the person who started an issue, or who made changes to code.
+
+It is extremely helpful in software development since it provides backups for the code. It ensures efficiency and agility in the development process.
+
+# Git Terminology
+
+**1. Repository**
+
+It is a path that holds entire data of the project files, such as a detailed explanation of the repository or changes made to the project. It can be considered as a folder of the specific project. Each project has its own repository.
+
+**2. Branch**
+
+Branches are used to create separate lines of development. A branch involves different versions of a repository, which separates from the main version of the product. A Git project can have multiple branches. By default, Git has a master branch. Different branches are usually created to develop a new feature. When the actual version of the software product is in progress, changes on code can be made on separate branches without interfering with the main branch.
+
+**3. Master**
+
+The default branch for development. Whenever a git repository is created, a branch named "master" is created and becomes the active branch.
+
+**4. Commit**
+
+The commit ensures to save the changes made in the local repository.
+
+**5. Pull**
+
+Git pull is used to fetch changes from the remote repository to a local repository on a local computer. Pull request gets the updates and merge with the local repository.
+
+**6. Push**
+
+Git push means transferring the content of a local repository to a remote repository. When changes are pushed to a repository, a branch is updated with the changes made.
+
+**7. Head**
+
+It's a pointer that points to the latest commit in the branch.
+
+**8. Clone**
+
+It's for creating the instance of the complete repository. Users can perform many operations with this local repository and commits to a remote repository.
+
+**9. Stashes**
+
+Git stash allows switching branches without committing unfinished changes on the current branch. If the stash command is executed, the change is still in progress, and continue to work on it later.
+
+**10. Merge**
+
+Merging is transferring the content of one branch (version 1) into another single branch (version 2). After merging, while version 1 remains the same, version 2 is changed.
+
+# Basic Git Commands
+
+`git init` creates a new empty repository.
+
+`git config` configures the author's name and email address to be used with commits.
+
+`git clone` creates a working copy of a local repository.
+
+`git add` is used to add one or more files in the working directory to the staging area.
+
+`git commit` is used to save changes to the local repository.
+
+`git status` lists the files that are changed and those will be added or committed.
+
+`git push` is used to transfer the content of a local repository into a remote repository.
+
+`git pull` is used to fetch and combine the changes made in a remote repository into the working directory.
+
+`git branch` shows available branches in the repository.
+
+`git merge` combines two separate branches.
+
+`git log`  is used to see the repository’s history by listing certain commit’s details.
+
+`git reset` resets the index and the working directory to the last git commit’s state.
+
+`git stash` temporarily saves the changes that are not ready to be committed.
+
+`git show`  is used to view information about any git object.
+
+`git fetch` fetches all objects from the remote repository that don’t currently reside in the local working directory.
+
+`git rebase` is used to apply certain changes from one branch to another.
+
