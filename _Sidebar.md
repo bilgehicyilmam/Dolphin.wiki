@@ -10,7 +10,7 @@
 
 ### :memo: Meeting Notes
 
-[Meeting #1](https://github.com/HBilge/Group1/wiki/Meeting-Notes)
+[Meeting #1](https://github.com/HBilge/Group1/wiki/Meeting-%231)
 
 ### :muscle: Weekly Effort
 
