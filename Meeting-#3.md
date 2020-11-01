@@ -15,7 +15,7 @@
 
 | __#__ | __Decision__  | __Responsible__      |
 |----------|-----------------|---------------|
-|1| Will be asked for a meeting with the instructor about permssion to be able to work on "Earthquake prediction using deep learning" concept |  Everyone |  
+|1| Will be asked for a meeting with the instructor about permission to be able to work on "Earthquake prediction using deep learning" concept |  Everyone |  
 |2| Research about Wikidata, Git, Entrez, and W3C Web Annotation Data Model will be completed. |  Everyone |   
 |3| Customizing the issues will be completed. |  Everyone |  
 
