@@ -14,6 +14,8 @@
 
 [Meeting #2](https://github.com/HBilge/Group1/wiki/Meeting-%232)
 
+[Meeting #3](https://github.com/HBilge/Group1/wiki/Meeting-%233)
+
 ### :muscle: Weekly Effort
 
 [Weekly Effort](https://github.com/HBilge/Group1/wiki/Weekly-Effort)
