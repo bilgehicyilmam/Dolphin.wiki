@@ -1,1 +1,1 @@
-Welcome to the Group1 wiki!
+Welcome to the Group Dolphin wiki!
