@@ -14,3 +14,5 @@
 
 ### :muscle: Weekly Effort
 
+[Weekly Effort](https://github.com/HBilge/Group1/wiki/Weekly-Effort)
+
