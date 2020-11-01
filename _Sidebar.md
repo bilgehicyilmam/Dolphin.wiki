@@ -7,3 +7,8 @@
 [3. W3C Web Annotation Data Model](https://github.com/HBilge/Group1/wiki/Research:-W3C-Web-Annotation-Data-Model)
 
 [4. Entrez](https://github.com/HBilge/Group1/wiki/Research:-Study-Entrez)
+
+### :memo: Meeting Notes
+
+### :muscle: Weekly Effort
+
