@@ -6,5 +6,5 @@ Web annotation is a way to express opinions freely on the web. Users can rate we
 
 Annotations are a set of connected resources that can be either a Body or a Target. Annotations can have zero or more bodies and one or more targets. The content of the body describes the target.
 
-# References:
+### References:
 (https://www.w3.org/TR/annotation-model/)
