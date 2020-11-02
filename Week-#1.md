@@ -37,6 +37,6 @@
 
 ### Team Effort
 
-As a team, we completed the tasks.
+As a team, we completed all the tasks.
 
 
