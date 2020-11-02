@@ -1,7 +1,5 @@
 # Entrez Programming Utilities (E-utilities)
 
-##### (https://www.ncbi.nlm.nih.gov/books/NBK25501/)
-
 The E-utilities are the public API to the NCBI Entrez system and allow access to all Entrez databases including PubMed, PMC, Gene, Nuccore, and Protein. 
 The E-utilities are a compilation of eight server-side programs. They accept fixed URL syntax for search, link, and retrieval operations. 
 
