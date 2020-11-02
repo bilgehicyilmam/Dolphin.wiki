@@ -1,12 +1,9 @@
 ### :earth_asia: Research
 
-[1. GIT as a Version Control System](https://github.com/HBilge/Group1/wiki/Git-as-a-Version-Control-System)
-
-[2. Wikidata](https://github.com/HBilge/Group1/wiki/Research:-Wikidata)
-
-[3. W3C Web Annotation Data Model](https://github.com/HBilge/Group1/wiki/Research:-W3C-Web-Annotation-Data-Model)
-
-[4. Entrez](https://github.com/HBilge/Group1/wiki/Research:-Study-Entrez)
+* [1. GIT as a Version Control System](https://github.com/HBilge/Group1/wiki/Git-as-a-Version-Control-System)
+* [2. Wikidata](https://github.com/HBilge/Group1/wiki/Research:-Wikidata)
+* [3. W3C Web Annotation Data Model](https://github.com/HBilge/Group1/wiki/Research:-W3C-Web-Annotation-Data-Model)
+* [4. Entrez](https://github.com/HBilge/Group1/wiki/Research:-Study-Entrez)
 
 ### :memo: Meeting Notes
 
