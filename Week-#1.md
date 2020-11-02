@@ -5,15 +5,21 @@
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
+| Repository Setup |  Github Repository Setup |  Tasks completed |  
 | Research |  Git, Wikidata, Entrez, W3C Web Annotation Model |  Tasks completed |   
 | Issues |  Issue and label creation |  Tasks completed |  
+| Meeting Notes |  Meeting Notes Template Creation and Organization |  Tasks completed |  
+| Effort Tracking |  Effort Tracking Template Creation and Organization |  Tasks completed |  
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 8 hours
+##### Total Duration: 9 hours
+
+* Completed repository setup.
 * Documenting research about Git, Wikidata, Entrez, W3C Web Annotation Model has been completed. 
 * Issues have been created and assigned to team members.
 * Labels were created.
+* Created the templates of Meeting Notes and Effort Tracking.
 
 <u>**Hasan Gökçe**</u>
 ##### Total Duration: 3 hours
@@ -31,9 +37,6 @@
 
 ### Team Effort
 
-
-
-***
-
+As a team, we completed the tasks.
 
 
