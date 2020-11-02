@@ -6,7 +6,7 @@ Web annotation is a way to express opinions freely on the web. Users can rate we
 
 Annotations are a set of connected resources that can be either a Body or a Target. Annotations can have zero or more bodies and one or more targets. The content of the body describes the target.
 
-### EXAMPLE 1: ### Basic Annotation Model
+#### EXAMPLE 1: Basic Annotation Model
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno1",
@@ -15,7 +15,7 @@ Annotations are a set of connected resources that can be either a Body or a Targ
   "target": "http://example.com/page1"
 }
 
-EXAMPLE 2: External Web Resources
+#### EXAMPLE 2: External Web Resources
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno2",
