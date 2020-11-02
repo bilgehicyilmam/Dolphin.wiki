@@ -107,6 +107,10 @@ Note #3: NCBI Rules:
               - For your questions contact technical support via eutilities@ncbi.nlm.nih.gov
               - For documentation: eutils.ncbi.nlm.nih.gov
 
+### References:
+
+    1. (https://www.ncbi.nlm.nih.gov/books/NBK25501/)
+    2. https://www.youtube.com/watch?v=BCG-M5k-gvE
 
 
 
