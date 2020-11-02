@@ -24,6 +24,7 @@
 * Documenting research about Entrez, W3C Web Annotation Model, Minutes Meeting has been completed.
 * Issues, milestones have been created and assigned to team members.
 * Labels were created.
+* Organized meeting notes.
 
 
 ### Team Effort
