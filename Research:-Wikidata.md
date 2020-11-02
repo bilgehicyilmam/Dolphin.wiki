@@ -17,6 +17,7 @@ Wikidata contains [items](https://www.wikidata.org/wiki/Help:Items) and [stateme
 ## Access with Requests Library
 In the program below, Python requests library is used which enables to access Web resources via HTTP.
 
+
 ```
 import requests
 
@@ -41,4 +42,5 @@ Description: Turkish Public University Located In İstanbul
 URL: http://www.wikidata.org/entity/Q896267
 ```
 
-
+## Video: Wikidata, Knowledge Graphs, and Beyond
+[![Wikidata, Knowledge Graphs, and Beyond](http://img.youtube.com/vi/Oips1aW738Q/0.jpg)](http://www.youtube.com/watch?v=Oips1aW738Q "Wikidata, Knowledge Graphs, and Beyond")
