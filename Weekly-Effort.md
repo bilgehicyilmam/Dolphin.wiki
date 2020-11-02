@@ -17,7 +17,7 @@
 
 <u>**Hasan Gökçe**</u>
 ##### Total Duration:
-
+* Slack workspace setup for the team.
 
 <u>**Kerem Mert Aksoy**</u>
 ##### Total Duration: 7 hours
