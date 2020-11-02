@@ -28,6 +28,7 @@ Annotations are a set of connected resources that can be either a Body or a Targ
   "type": "Annotation",
 
   "body": {
+
     "id": "http://example.org/analysis1.mp3",
 
     "format": "audio/mpeg",
@@ -35,6 +36,7 @@ Annotations are a set of connected resources that can be either a Body or a Targ
     "language": "fr"
   },
   "target": {
+
     "id": "http://example.gov/patent1.pdf",
 
     "format": "application/pdf",
