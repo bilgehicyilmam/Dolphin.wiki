@@ -20,7 +20,10 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 7 hours
+* Documenting research about Entrez, W3C Web Annotation Model, Minutes Meeting has been completed.
+* Issues, milestones have been created and assigned to team members.
+* Labels were created.
 
 
 ### Team Effort
