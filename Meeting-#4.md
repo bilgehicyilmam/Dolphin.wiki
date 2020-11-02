@@ -15,7 +15,7 @@
 | __#__ | __Decision__  | __Responsible__      |
 |----------|-----------------|---------------|
 |1| Initial repo has been completed. |  None |   
-|2| Issues are created. |  None|  
+|2| Introductory issues are created. |  None|  
 
 
 
