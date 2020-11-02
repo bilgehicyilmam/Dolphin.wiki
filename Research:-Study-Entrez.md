@@ -3,7 +3,7 @@
 ##### (https://www.ncbi.nlm.nih.gov/books/NBK25501/)
 
 The E-utilities are the public API to the NCBI Entrez system and allow access to all Entrez databases including PubMed, PMC, Gene, Nuccore, and Protein. 
-The E-utilities are a compilation of nine server-side programs. They accept fixed URL syntax for search, link, and retrieval operations. 
+The E-utilities are a compilation of eight server-side programs. They accept fixed URL syntax for search, link, and retrieval operations. 
 
 The E-utilities are the structured interface to the Entrez system, including 38 databases covering a variety of biomedical data, including nucleotide and protein sequences, gene records, three-dimensional molecular structures, and the biomedical literature. Any computer language can send a URL to the E-utilities server and interpret the XML response; examples of such languages are Perl, Python, Java, and C++.
 
