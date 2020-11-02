@@ -9,27 +9,44 @@ Annotations are a set of connected resources that can be either a Body or a Targ
 #### EXAMPLE 1: Basic Annotation Model
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
+
   "id": "http://example.org/anno1",
+
   "type": "Annotation",
+
   "body": "http://example.org/post1",
+
   "target": "http://example.com/page1"
 }
 
 #### EXAMPLE 2: External Web Resources
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
+
   "id": "http://example.org/anno2",
+
   "type": "Annotation",
+
   "body": {
+
     "id": "http://example.org/analysis1.mp3",
+
     "format": "audio/mpeg",
+
     "language": "fr"
+
   },
+
   "target": {
+
     "id": "http://example.gov/patent1.pdf",
+
     "format": "application/pdf",
+
     "language": ["en", "ar"],
+
     "textDirection": "ltr",
+
     "processingLanguage": "en"
   }
 }
