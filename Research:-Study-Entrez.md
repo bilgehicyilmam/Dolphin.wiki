@@ -33,7 +33,7 @@ ESearch and ESummary perform these tasks. On the other hand, EGQuery is a global
 
 1. ESearch (text searches): Responds to a text query with the list of matching UIDs in a given database. (PubMed, Nucleotide, Gene)
 
-   Sample: "baseURL/esearch.fcgi?.db=nuccore&term=mouse[orgn]" will return all 'mouse' seqeunces in the 'nucleotide' database.
+   ####Sample:#### "baseURL/esearch.fcgi?.db=nuccore&term=mouse[orgn]" will return all 'mouse' seqeunces in the 'nucleotide' database.
 
 2. EPost (UID uploads): Accepts a list of UIDs from a given database, stores the set on the History Server, and responds with a query key and web environment for the uploaded dataset.
 
