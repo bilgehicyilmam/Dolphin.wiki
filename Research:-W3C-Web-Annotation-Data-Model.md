@@ -6,6 +6,16 @@ Web annotation is a way to express opinions freely on the web. Users can rate we
 
 Annotations are a set of connected resources that can be either a Body or a Target. Annotations can have zero or more bodies and one or more targets. The content of the body describes the target.
 
+### Web Annotation Principles:
+
+ - Annotation is a graph with a root which depicts relationship with different resources.
+ - Bodies and Targets are the two main resources that participate in this relationship.
+ - Annotations might have 0 to many Bodies and 1 to many Targets
+ - Body resources content is related to the content of the Target resources.
+ - Annotations, Bodies and Targets all have their own properties embracing creation and descriptive info.
+ - Motivation resource represent the intention behind the creation of an Annotation or an inclusion of Target and Body.
+
+
 #### EXAMPLE 1: Basic Annotation Model
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
