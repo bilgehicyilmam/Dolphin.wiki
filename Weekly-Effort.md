@@ -16,8 +16,10 @@
 * Labels were created.
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration:
+##### Total Duration: 3 hours
 * Slack workspace setup for the team.
+* Research for time tracking tools.
+* Update on "Wikidata" page.
 
 <u>**Kerem Mert Aksoy**</u>
 ##### Total Duration: 7 hours
