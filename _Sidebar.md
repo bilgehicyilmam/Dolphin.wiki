@@ -20,5 +20,5 @@
 
 ### :muscle: Weekly Effort
 
-[Weekly #1](https://github.com/HBilge/Dolphin/wiki/Week-%231)
+[Week #1](https://github.com/HBilge/Dolphin/wiki/Week-%231)
 
