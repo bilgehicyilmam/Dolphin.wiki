@@ -31,7 +31,9 @@ ESearch and ESummary perform these tasks. On the other hand, EGQuery is a global
 
 ## The Nine E-utilities
 
-1. ESearch (text searches): Responds to a text query with the list of matching UIDs in a given database.
+1. ESearch (text searches): Responds to a text query with the list of matching UIDs in a given database. (PubMed, Nucleotide, Gene)
+
+   Sample: "baseURL/esearch.fcgi?.db=nuccore&term=mouse[orgn]" will return all 'mouse' seqeunces in the 'nucleotide' database.
 
 2. EPost (UID uploads): Accepts a list of UIDs from a given database, stores the set on the History Server, and responds with a query key and web environment for the uploaded dataset.
 
@@ -39,7 +41,7 @@ ESearch and ESummary perform these tasks. On the other hand, EGQuery is a global
 
 4. ESummary (document summary downloads): Responds to a list of UIDs from a given database with the corresponding document summaries.
 
-5. ELink (Entrez links): Responds to a list of UIDs in a given database with either a list of related UIDs in the same database or in another Entrez database. It checks if the link exists from a list of one or more UIDs. It creates a hyperlink to the primary LinkOut provider for a specific UID and database.
+5. ELink (Entrez links): Responds to a list of UIDs in a given database with either a list of related UIDs in the same database or in another Entrez database. It checks if the link exists from a list of one or more UIDs (Linking the record in different databases). It creates a hyperlink to the primary LinkOut provider for a specific UID and database.
 
 6. EFetch (data record downloads): Responds to a list of UIDs in a given database with the corresponding data records.
 
@@ -48,6 +50,8 @@ ESearch and ESummary perform these tasks. On the other hand, EGQuery is a global
 8. EGQuery (global query): Responds to a text query with the number of records matching the query in each Entrez database.
 
 9. ECitMatch (batch citation searching in PubMed): Retrieves PubMed IDs corresponding to a set of input citation strings.
+
+Note: Other than EFetch, E-utilities return the data in XML format.
 
 
 
