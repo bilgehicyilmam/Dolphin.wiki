@@ -10,13 +10,10 @@
 
 ### :memo: Meeting Notes
 
-[Meeting #4](https://github.com/HBilge/Group1/wiki/Meeting-%234)
-
-[Meeting #3](https://github.com/HBilge/Group1/wiki/Meeting-%233)
-
-[Meeting #2](https://github.com/HBilge/Group1/wiki/Meeting-%232)
-
-[Meeting #1](https://github.com/HBilge/Group1/wiki/Meeting-%231)
+* [Meeting #4](https://github.com/HBilge/Group1/wiki/Meeting-%234)
+* [Meeting #3](https://github.com/HBilge/Group1/wiki/Meeting-%233)
+* [Meeting #2](https://github.com/HBilge/Group1/wiki/Meeting-%232)
+* [Meeting #1](https://github.com/HBilge/Group1/wiki/Meeting-%231)
 
 ### :muscle: Weekly Effort
 
