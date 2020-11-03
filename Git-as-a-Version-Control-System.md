@@ -103,7 +103,7 @@ When we create a branch on a repository, new branch has all commits of master br
 After creating a new branch, next command is probably ````git checkout new_branch```. After checkout, new changes have no impact on the master branch.
 
 ### 4. commit on the new branch
-After switching to new branch, all commands are the same such as ```git add filename``` or ````git commit -m "Commit Message"```
+After switching to new branch, all commands are the same such as ```git add filename``` or ```git commit -m "Commit Message"```
 
 ### 5. git merge
 If we are ready to include all changes to the master branch, the command is:
