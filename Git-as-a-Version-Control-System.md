@@ -128,6 +128,20 @@ branch version of line
 >>>>>>> new_branch
 ```
 
-### delete branch
+### 7. delete branch
+For a git branch, end goal is to merge that feature into the master branch. After the final merge, we can delete this branch since it has completed its mission. The command is:
+
+```delete branch -d branch_name```
+
+Also there is a difference between -d and -D To [see](https://stackoverflow.com/questions/31185519/what-is-the-difference-between-using-d-and-d-when-deleting-a-branch-in-git#:~:text=2%20Answers&text=git%20branch%20%2Dd%20is%20for,even%20if%20it's%20not%20merged.)
+
+### 8. generalizations
+Git branch workflow commands:
+
+- `git branch`: Lists all branches
+- `git branch branch_name`: Creates a new branch
+- `git checkout branch_name`: Used to switch to a branch
+- `git merge branch_name`: Used to join one branch to another
+- `git branch -d branch_name`: Deletes the branch
 
 # Git Teamwork
