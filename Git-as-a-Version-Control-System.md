@@ -84,3 +84,14 @@ Merging is transferring the content of one branch (version 1) into another singl
 
 `git rebase` is used to apply certain changes from one branch to another.
 
+# Git Branching
+
+## git branch
+
+Besides the master branch, we can create new branches to work on a new module or feature. Changes in the new branch won't have any effect until the merge operation.
+
+We can use this command to list branches if we have
+
+```git branch```
+
+# Git Teamwork
