@@ -87,13 +87,11 @@ Merging is transferring the content of one branch (version 1) into another singl
 # Git Branching
 
 ### 1. git branch
-
 Besides the master branch, we can create new branches to work on a new module or feature. Changes in the new branch won't have any effect until the merge operation.
 
 We can use this command to list branches if we have: ```git branch```
 
 ### 2. branching overview
-
 When we create a branch on a repository, new branch has all commits of master branch. It may also have new commits which master does not have. To create a new branch ```git branch new_branch```. The branch name should be parallel with the purpose of the branch. Also, branch name cannot contain whitespace. But, it can have dash and underscore symbols:
 
 * ~~git branch new branch~~
@@ -105,7 +103,20 @@ When we create a branch on a repository, new branch has all commits of master br
 After creating a new branch, next command is probably ````git checkout new_branch```. After checkout, new changes have no impact on the master branch.
 
 ### 4. commit on the new branch
+After switching to new branch, all commands are the same such as ```git add filename``` or ````git commit -m "Commit Message"```
 
+### 5. git merge
+If we are ready to include all changes to the master branch, the command is:
+
+```git merge branch_name ```
+
+Keep in mind:
+* Our purpose is to update the master branch with new changes
+* New branch is a giver branch, it means new changes come from this branch.
+* Master is receiver because it takes new changes
+
+### 6. merge conflict
+If there is no change in master, the merge operation will be successful. But, if the master has been changed, the merge operation will fail. If we made a commit on master before merging two branches, the merge operation will fail. Git cannot read our minds about which changes we want to keep since both of them are new changes.
 
 
 # Git Teamwork
