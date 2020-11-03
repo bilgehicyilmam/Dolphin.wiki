@@ -116,7 +116,7 @@ Keep in mind:
 * Master is receiver because it takes new changes
 
 ### 6. merge conflict
-If there is no change in master, the merge operation will be successful. But, if the master has been changed, the merge operation will fail. If we made a commit on master before merging two branches, the merge operation will fail. Git cannot read our minds about which changes we want to keep since both of them are new changes.
+If there is no change in master, the merge operation will be successful. But, if the master has been changed, the merge operation will fail. In other words,  if we made a commit on master before merging two branches, the merge operation will fail. Git cannot read our minds about which changes we want to keep since both of them are new changes.
 
 
 # Git Teamwork
