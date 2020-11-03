@@ -86,15 +86,20 @@ Merging is transferring the content of one branch (version 1) into another singl
 
 # Git Branching
 
-## 1. git branch
+### 1. git branch
 
 Besides the master branch, we can create new branches to work on a new module or feature. Changes in the new branch won't have any effect until the merge operation.
 
 We can use this command to list branches if we have: ```git branch```
 
-## 2. branching overview
+### 2. branching overview
 
-When we create a branch on a repository, new branch has all commits of master branch. It may also have new commits which master does not have. To create a new branch ```git branch new_branch```
+When we create a branch on a repository, new branch has all commits of master branch. It may also have new commits which master does not have. To create a new branch ```git branch new_branch```. The branch name should be parallel with the purpose of the branch. Also, branch name cannot contain whitespace. But, it can have dash and underscore symbols:
+
+* ~~git branch new branch~~
+* git branch newbranch
+* git branch new_branch
+* git branch new-branch
 
 
 # Git Teamwork
