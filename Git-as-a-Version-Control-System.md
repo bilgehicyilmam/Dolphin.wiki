@@ -85,7 +85,6 @@ Merging is transferring the content of one branch (version 1) into another singl
 `git rebase` is used to apply certain changes from one branch to another.
 
 # Git Branching
-
 ### 1. git branch
 Besides the master branch, we can create new branches to work on a new module or feature. Changes in the new branch won't have any effect until the merge operation. We can use this command to list branches: 
 
@@ -145,3 +144,12 @@ Git branch workflow commands:
 - `git branch -d branch_name`: Deletes the branch
 
 # Git Teamwork
+To be able to work with others on a project, we need:
+* A complete copy of the project on our own computer.
+* A way to see changes for each file.
+
+This where remotes come to help. A remote is a shared Git repository 
+which makes it possible to work on the same project from different locations. 
+Collaborators can work independently and can apply changes to the shared 
+repository.
+
