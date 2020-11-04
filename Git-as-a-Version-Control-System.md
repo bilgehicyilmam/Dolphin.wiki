@@ -197,7 +197,9 @@ The Git Workflow typically follows this order:
 Steps 1 and 4 are not an obligation, but these steps prevent conflicts.
 
 ### 7. git push
-In the push step, we send the new branch to the remote repository. In this way, other team members can review the new feature. They can see the branch and merge our work with the master. On the other hand, we can use the push command in other ways, in this perspective we have followed an order to be able to follow a typical order. 
+In the push step, we send the new branch to the remote repository. In this way, other team members can review the new feature. They can see the branch and merge our work with the master. On the other hand, we can use the push command in other ways, in this perspective we have followed an order to be able to follow a typical order. Code:
+
+```git push origin your_branch_name```
 
 ### 8. Generalizations
 A remote: 
