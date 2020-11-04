@@ -189,7 +189,22 @@ first is _origin/master_ second is the local _master_. By using fetch command we
 The Git Workflow typically follows this order:
 
 1. Fetch and merge from remote
-2. 
+2. Create a branch to work on a new feature
+3. Commit new features
+4. Fetch and merge from remote to prevent conflicts
+5. Push your branch to the remote
 
+Steps 1 and 4 are not an obligation, but these steps prevent conflicts.
+
+### 7. git push
+In the push step, we send the new branch to the remote repository. In this way, other team members can review the new feature. They can see the branch and merge our work with the master. On the other hand, we can use the push command in other ways, in this perspective we have followed an order to be able to follow a typical order. 
+
+### 8. Generalizations
+A remote: 
+The Git Collaborative Workflow is
+Also commands:
+* git clone
+* git remote -v
+* git fetch
 
 
