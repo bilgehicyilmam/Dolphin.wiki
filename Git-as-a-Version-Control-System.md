@@ -159,7 +159,7 @@ The first step is cloning the remote repository with this command. ```remote_loc
 
 ```git remote -v``` 
 
-On the output below, 
+On the output below, the ```origin``` is an automatic name to represent this repository, and we have an option to change.
 
 ```
 origin  https://github.com/HBilge/Dolphin.wiki.git (fetch)
