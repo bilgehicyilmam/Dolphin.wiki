@@ -153,3 +153,16 @@ which makes it possible to work on the same project from different locations.
 Collaborators can work independently and can apply changes to the shared 
 repository.
 
+```git clone remote_location clone_name```
+
+The first step is cloning the remote repository with this command. ```remote_location``` can be a web address or file location. ```clone_name``` new folder name for our computer.
+
+```git remote -v``` 
+
+On the output below, 
+
+```
+origin  https://github.com/HBilge/Dolphin.wiki.git (fetch)
+origin  https://github.com/HBilge/Dolphin.wiki.git (push)
+```
+
