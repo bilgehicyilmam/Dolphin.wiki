@@ -202,11 +202,14 @@ In the push step, we send the new branch to the remote repository. In this way, 
 ```git push origin your_branch_name```
 
 ### 8. Generalizations
-A remote: 
-The Git Collaborative Workflow is
+A _remote_ is a shared Git repository. In our case, we are using Github.
+The _Git Collaborative Workflow_ are steps to work on a repository with a team in a smooth way.
+
 Also commands:
-* git clone
-* git remote -v
-* git fetch
+* ```git clone```
+* ```git remote -v```
+* ```git fetch```
+* ```git merge origin/master```
+* ```git push origin your_branch_name```
 
 
