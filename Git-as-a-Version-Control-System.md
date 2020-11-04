@@ -144,20 +144,25 @@ Git branch workflow commands:
 - `git branch -d branch_name`: Deletes the branch
 
 # Git Teamwork
+### 1. The remote
 To be able to work with others on a project, we need:
 * A complete copy of the project on our own computer.
 * A way to see changes for each file.
 
-This where remotes come to help. A remote is a shared Git repository 
+This is where remotes come to help. A _remote_ is a shared Git repository 
 which makes it possible to work on the same project from different locations. 
 Collaborators can work independently and can apply changes to the shared 
 repository.
+
+### 2. Cloning a remote
 
 ```git clone remote_location clone_name```
 
 The first step is cloning the remote repository with this command. ```remote_location``` can be a web address or file location. ```clone_name``` new folder name for our computer.
 
-```git remote -v``` 
+### 3. Show remote details
+
+ ```git remote -v``` 
 
 On the output below, the ```origin``` is an automatic name to represent this repository, and we have an option to change.
 
@@ -165,4 +170,26 @@ On the output below, the ```origin``` is an automatic name to represent this rep
 origin  https://github.com/HBilge/Dolphin.wiki.git (fetch)
 origin  https://github.com/HBilge/Dolphin.wiki.git (push)
 ```
+
+### 4. git fetch
+After cloning a repository, another team member may change the remote repository. 
+An easy way to get changes is the fetch command.
+
+```git fetch```
+
+It brings changes to your computer, but not make any merge operation.
+
+### 5. git merge
+In the situation above, there are two important branches to consider: 
+first is _origin/master_ second is the local _master_. By using fetch command we bring changes from the origin/master to our local master, but changes have not been applied yet. As a  normal merge operation, we integrate origin's master branch into our local master with:
+
+```git merge origin/master```
+
+### 6.Git Workflow
+The Git Workflow typically follows this order:
+
+1. Fetch and merge from remote
+2. 
+
+
 
