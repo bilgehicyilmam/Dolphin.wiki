@@ -1,12 +1,14 @@
 # W3C Web Annotation Data Model
 
-The Web Annotation Data Model is a model that facilitates the sharing and reuse of annotations across various hardware and software platforms. Annotations are usually used to communicate information about a resource or associations between resources. For example, a comment on a web page, photo, video, or blog post can be considered as an annotation. This system enables users to add, change, or remove information from a resource.
+The Web Annotation Data Model is a model that facilitates the sharing and reuse of annotations across various hardware and software platforms. Annotating is building connections between various pieces of data. Annotations are usually used to communicate information about a resource or associations between resources. For example, a comment on a web page, photo, video, or blog post can be considered as an annotation. This system enables users to add, change, or remove information from a resource.
 
 Web annotation is a way to express opinions freely on the web. Users can rate web content for its usefulness or suitability. They can build communities of common interests by sharing annotations. Publishers can add value to their content. Web Annotation is a standard way of creating similar annotations for digital content that is standardized by the W3C Web Annotation Working Group.
 
-### Web Annotation Principles:
+### Web Annotation Principles
 
-Annotations are a set of connected resources that can be either a Body or a Target. 
+Annotations are a set of connected resources that can be either a Body or a Target. The body is related to the target, and the nature of the relationship depends on the intention of the annotation. Annotations can contain text, image, video, etc. The image below displays the relationship between annotation, the body of information, and the target.
+
+![image](https://user-images.githubusercontent.com/61224886/98114997-27c4f600-1eb7-11eb-95c1-cdff2a08008e.png)
 
  - Annotation is a graph with a root that depicts a relationship with different resources.
  - Bodies and Targets are the two main resources that participate in this relationship.
@@ -14,6 +16,8 @@ Annotations are a set of connected resources that can be either a Body or a Targ
  - The content of the Body describes Target.
  - Annotations, bodies, and targets all have their own properties embracing creation and descriptive info.
  - Motivation resource represents the intention behind the creation of an Annotation or inclusion of Target and Body.
+
+### Web Annotation Framework
 
 #### EXAMPLE 1: Basic Annotation Model
 {
