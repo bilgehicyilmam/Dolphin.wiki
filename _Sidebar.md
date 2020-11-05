@@ -1,6 +1,7 @@
 ### :scroll: Documentation
 [1. Project Description](https://github.com/HBilge/Dolphin/wiki/Project-Description)
 
+[2. Requirement Elicitation Questions](https://github.com/HBilge/Dolphin/wiki/Requirement-Elicitation-Questions)
 
 ### :earth_asia: Research
 
