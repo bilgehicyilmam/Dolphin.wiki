@@ -18,12 +18,13 @@
 [5. Graph Neural Network](https://github.com/HBilge/Dolphin/wiki/Graph-Neural-Network-Educational-Material)
 
 ### :memo: Meeting Notes
-
-* [Meeting #1](https://github.com/HBilge/Group1/wiki/Meeting-%231)
-* [Meeting #2](https://github.com/HBilge/Group1/wiki/Meeting-%232)
-* [Meeting #3](https://github.com/HBilge/Group1/wiki/Meeting-%233)
-* [Meeting #4](https://github.com/HBilge/Group1/wiki/Meeting-%234)
 * [Meeting #5](https://github.com/HBilge/Dolphin/wiki/Meeting-%235)
+* [Meeting #4](https://github.com/HBilge/Group1/wiki/Meeting-%234)
+* [Meeting #3](https://github.com/HBilge/Group1/wiki/Meeting-%233)
+* [Meeting #2](https://github.com/HBilge/Group1/wiki/Meeting-%232)
+* [Meeting #1](https://github.com/HBilge/Group1/wiki/Meeting-%231)
+
+
 
 ### :muscle: Weekly Effort
 
