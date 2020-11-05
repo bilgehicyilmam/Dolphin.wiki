@@ -17,7 +17,7 @@ Annotations are a set of connected resources that can be either a Body or a Targ
  - Annotations, bodies, and targets all have their own properties embracing creation and descriptive info.
  - Motivation resource represents the intention behind the creation of an Annotation or inclusion of Target and Body.
 
-### Web Annotation Framework
+### Some Examples of Web Annotation Framework
 #### EXAMPLE 1: Basic Annotation Model
 **Example Use Case:** Alice posts a comment on a web page. In this example post is the body resource, the web page is the target resource.
 
@@ -53,6 +53,19 @@ Annotations are a set of connected resources that can be either a Body or a Targ
   }
 }
 ```
+
+#### EXAMPLE 3: Annotations without a Body
+**Example Use Case:** Alex highlights a particular region of his book with a yellow pen, and doesn't give any comment. In this example, the body is omitted.
+
+```
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno27",
+  "type": "Annotation",
+  "target": "http://example.org/ebook1"
+}
+```
+
 
 ### References:
 * https://www.w3.org/TR/annotation-model/
