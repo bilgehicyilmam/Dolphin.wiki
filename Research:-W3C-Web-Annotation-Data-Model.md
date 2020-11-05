@@ -2,7 +2,7 @@
 
 The Web Annotation Data Model is a model that facilitates the sharing and reuse of annotations across various hardware and software platforms. Annotating is building connections between various pieces of data. Annotations are usually used to communicate information about a resource or associations between resources. For example, a comment on a web page, photo, video, or blog post can be considered as an annotation. This system enables users to add, change, or remove information from a resource.
 
-Web annotation is a way to express opinions freely on the web. Users can rate web content for its usefulness or suitability. They can build communities of common interests by sharing annotations. Publishers can add value to their content. Web Annotation is a standard way of creating similar annotations for digital content that is standardized by the W3C Web Annotation Working Group.
+Web annotation is a way to express opinions freely on the web. Users can rate web content for its usefulness or suitability. They can build communities of common interests by sharing annotations. Publishers can add value to their content. Web Annotation is a standard way of creating similar annotations for digital content that is standardized by the W3C Web Annotation Working Group. The standardization include [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/), [Web Annotation Vocabulary](https://www.w3.org/TR/annotation-vocab/), [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/), [Embedding Web Annotations in HTML](https://www.w3.org/TR/annotation-html/), and [Selectors and States](https://www.w3.org/TR/selectors-states/). They all define a serialization of the Web annotation-specific profile of JSON-LD.
 
 ### Web Annotation Principles
 
@@ -20,6 +20,7 @@ Annotations are a set of connected resources that can be either a Body or a Targ
 ### Web Annotation Framework
 
 #### EXAMPLE 1: Basic Annotation Model
+```
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
 
@@ -31,8 +32,9 @@ Annotations are a set of connected resources that can be either a Body or a Targ
 
   "target": "http://example.com/page1"
 }
-
+```
 #### EXAMPLE 2: External Web Resources
+```
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
 
@@ -61,5 +63,8 @@ Annotations are a set of connected resources that can be either a Body or a Targ
     "processingLanguage": "en"
   }
 }
+```
+
 ### References:
-(https://www.w3.org/TR/annotation-model/)
+* https://www.w3.org/TR/annotation-model/
+* https://www.youtube.com/watch?v=m2cJNDs7y2Y
