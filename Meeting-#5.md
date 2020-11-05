@@ -12,7 +12,12 @@ We made a discussion about:
 2. the necessity to read and understand the project description very well in order to raise the requirement elicitation questions. 
 3. the necessity to fetch sample data from PubMed to be able to proceed better with the project.
 
+On the other hand, we discussed the responsible person for these issues. 
 
+5. Who will be responsible for these issues? 
+6. Should we separate these tasks to a specific person or not?
+7. If we separate a particular task to a specific person, is it going to be helpful for other members of the group?
+8. When should be the deadline for each of these tasks? Are all of these tasks going to be finished on Sunday?
 
 **Decision**
 
