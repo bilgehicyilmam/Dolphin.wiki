@@ -2,7 +2,7 @@
 
 ### Date: Nov 04, 2020 - Zoom Meeting shared via WhatsApp group
 ### Time: 23:00 - 24:00
-**Name of the minute officer:** None
+**Name of the minute officer:** Bilge Hiçyılmam
 
 **Discussion**
 
