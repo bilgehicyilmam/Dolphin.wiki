@@ -18,48 +18,37 @@ Annotations are a set of connected resources that can be either a Body or a Targ
  - Motivation resource represents the intention behind the creation of an Annotation or inclusion of Target and Body.
 
 ### Web Annotation Framework
-
 #### EXAMPLE 1: Basic Annotation Model
+**Example Use Case:** Alice posts a comment on a web page. In this example post is the body resource, the web page is the target resource.
+
 ```
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
-
   "id": "http://example.org/anno1",
-
   "type": "Annotation",
-
   "body": "http://example.org/post1",
-
   "target": "http://example.com/page1"
 }
 ```
+
 #### EXAMPLE 2: External Web Resources
+**Example Use Case:** Emily publishes an mp3 file on the web site that is about an analysis of a patent. Then, she posts a PDF file about it. In this example PDF file is the body, mp3 file is the target.
+
 ```
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
-
   "id": "http://example.org/anno2",
-
   "type": "Annotation",
-
   "body": {
-
     "id": "http://example.org/analysis1.mp3",
-
     "format": "audio/mpeg",
-
     "language": "fr"
   },
   "target": {
-
     "id": "http://example.gov/patent1.pdf",
-
     "format": "application/pdf",
-
     "language": ["en", "ar"],
-
     "textDirection": "ltr",
-
     "processingLanguage": "en"
   }
 }
