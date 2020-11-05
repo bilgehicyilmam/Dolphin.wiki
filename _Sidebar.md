@@ -6,6 +6,8 @@
 
 [3. W3C Web Annotation Data Model](https://github.com/HBilge/Group1/wiki/Research:-W3C-Web-Annotation-Data-Model)
 
+> [3.1. Web Annotation Data Model Examples](https://github.com/HBilge/Dolphin/wiki/Web-Annotation-Model-Examples)
+
 [4. Entrez](https://github.com/HBilge/Group1/wiki/Research:-Study-Entrez)
 
 ### :memo: Meeting Notes
