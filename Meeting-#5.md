@@ -12,9 +12,13 @@ We made a discussion about:
 2. the necessity to read and understand the project description very well in order to raise the requirement elicitation questions. 
 3. the necessity to fetch sample data from PubMed to be able to proceed better with the project.
 
-**P.S.** To able to help each other during the implementation phase, we have decided to assign these issues to all members of the group. 
+
 
 **Decision**
+
+**P.S.** To able to help each other during the implementation phase, we have decided to assign these issues to all members of the group. 
+
+
 
 | __#__ | __Decision__  | __Responsible__      |__Deadline__   |
 |----------|-----------------|---------------|---------------|
