@@ -98,3 +98,22 @@ print("The corrected term:", record["CorrectedQuery"])
 The term that is searched: biopythooon
 The corrected term: biopython
 ````
+
+**Bio.Entrez.esummary:** retrieves summaries from IDs.
+````
+from Bio import Entrez
+Entrez.email = "bilge.hicyilmam@boun.edu.tr"
+handle = Entrez.esummary(db="pubmed", id="19304860")
+record = Entrez.read(handle)
+print("Title of Article:", record[0]["Title"])
+print("Publication Date:", record[0]["PubDate"])
+print("Author List:", record[0]["AuthorList"])
+print("Journal:", record[0]["Source"])
+````
+**Output:**
+````
+Title of Article: Acute tryptophan depletion selectively attenuates cardiac slowing in an Eriksen flanker task.
+Publication Date: 2010 Oct
+Author List: ['Van der Veen FM', 'Evers EA', 'Mies GW', 'Vuurman EF', 'Jolles J']
+Journal: J Psychopharmacol
+````
