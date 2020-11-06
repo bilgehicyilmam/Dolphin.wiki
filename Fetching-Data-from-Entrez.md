@@ -1,0 +1,89 @@
+# Fetching Data from Entrez 
+
+## Biopython
+
+Biopython is an open-source python package used in the bioinformatics field. It is a collection of python modules to read all genetic databases like GenBank, etc., and interfaces to run other bioinformatics tools such as Entrez, etc. Biopython provides `Bio.Entrez` (Entrez specific module) to access the Entrez database. 
+
+### Database Connection
+
+````
+from Bio import Entrez
+Entrez.email = "bilge.hicyilmam@boun.edu.tr"
+info = Entrez.einfo()
+data  = Entrez.read(info)
+print(data.keys())
+print(data['DbList'])
+````
+
+**Output**
+````
+Key of Entrez Databases' Dictionary: dict_keys(['DbList'])
+Entrez Databases:
+['pubmed', 'protein', 'nuccore', 'ipg', 'nucleotide', 'structure', 'sparcle', 'protfam', 'genome', 'annotinfo', 'assembly', 'bioproject', 'biosample', 'blastdbinfo', 'books', 'cdd', 'clinvar', 'gap', 'gapplus', 'grasp', 'dbvar', 'gene', 'gds', 'geoprofiles', 'homologene', 'medgen', 'mesh', 'ncbisearch', 'nlmcatalog', 'omim', 'orgtrack', 'pmc', 'popset', 'proteinclusters', 'pcassay', 'biosystems', 'pccompound', 'pcsubstance', 'seqannot', 'snp', 'sra', 'taxonomy', 'biocollections', 'gtr']
+````
+
+Entrez search system returns XML file and the Biopython module turn is to a python dictionary and lists.
+
+### Fuctions
+
+The E-utilities functions in detail are [here.](https://www.ncbi.nlm.nih.gov/books/NBK25499/#chapter4.EPost)
+
+**Bio.Entrez.epost:** Post a list of UIs for future use in the user’s environment.
+
+**Bio.Entrez.efetch:** retrieves records in the requested format from a list UIs or from the user’s environment.
+
+**Bio.Entrez.esearch:** searches and retrieves primary IDs (for use in EFetch, ELink and ESummary).
+
+````
+from Bio import Entrez
+Entrez.email = "bilge.hicyilmam@boun.edu.tr"
+data = Entrez.esearch(db="nucleotide", retmax=10, term="opuntia[ORGN] accD", idtype="acc")
+record = Entrez.read(data)
+print("List of IDs:", record["IdList"])
+````
+
+**Output**
+
+````
+List of IDs: ['MN114084.1', 'EF590893.1', 'EF590892.1', 'HQ620723.1']
+````
+
+**Bio.Entrez.elink:** checks for the existence of Related Articles link from a list of one or more primary IDs.
+
+````
+from Bio import Entrez
+Entrez.email = "bilge.hicyilmam@boun.edu.tr"
+data = Entrez.esearch(db="nucleotide", retmax=10, term="opuntia[ORGN] accD", idtype="acc")
+record = Entrez.read(data)
+pmid = record["IdList"][0]
+link = Entrez.elink(dbfrom="pubmed", id=pmid, linkname="pubmed_pubmed")
+record = Entrez.read(link)
+print("LinkName is:", record[0]["LinkSetDb"][0]["LinkName"])
+````
+
+**Output**
+````
+LinkName is: pubmed_pubmed
+````
+
+**Bio.Entrez.egquery:** provides Entrez database counts in XML for a single search using Global Query.
+
+````
+from Bio import Entrez
+Entrez.email = "bilge.hicyilmam@boun.edu.tr"
+handle = Entrez.egquery(term="biopython")
+record = Entrez.read(handle)
+print("The term to search is:", record["Term"])
+print("In the database of", record["eGQueryResult"][0]["DbName"], "there are",record["eGQueryResult"][0]["Count"], "biopython term is found.")
+````
+
+**Output:**
+
+````
+The term to search is: biopython
+In the database of pubmed there are 28 biopython term is found.
+````
+
+
+
+
