@@ -15,6 +15,8 @@
 
 [4. Entrez](https://github.com/HBilge/Group1/wiki/Research:-Study-Entrez)
 
+> [4.1. Fetching Data from Entrez](https://github.com/HBilge/Dolphin/wiki/Fetching-Data-from-Entrez)
+
 [5. Graph Neural Network](https://github.com/HBilge/Dolphin/wiki/Graph-Neural-Network-Educational-Material)
 
 ### :memo: Meeting Notes
