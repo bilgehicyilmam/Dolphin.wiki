@@ -84,6 +84,17 @@ The term to search is: biopython
 In the database of pubmed there are 28 biopython term is found.
 ````
 
+**Bio.Entrez.espell:** If available, retrieves spelling suggestions.
+````
+from Bio import Entrez
+Entrez.email = "bilge.hicyilmam@boun.edu.tr"
+record = Entrez.read(Entrez.espell(term="biopythooon"))
+print("The term that is searched:", record["Query"])
+print("The corrected term:", record["CorrectedQuery"])
+````
 
-
-
+**Output**
+````
+The term that is searched: biopythooon
+The corrected term: biopython
+````
