@@ -5,6 +5,16 @@ The E-utilities are a compilation of eight server-side programs. They accept fix
 
 The E-utilities are the structured interface to the Entrez system, including 38 databases covering a variety of biomedical data, including nucleotide and protein sequences, gene records, three-dimensional molecular structures, and the biomedical literature. Any computer language can send a URL to the E-utilities server and interpret the XML response; examples of such languages are Perl, Python, Java, and C++.
 
+Entrez is an online query system that is provided by NCBI. It provides access to many known biology databases. Some of the databases that can be accessed through Entrez are below:
+
+* Pubmed
+* Protein (Sequence Database)
+* Genome (Whole Genome Database)
+* Structure (Three Dimensional Macromolecular Structure)
+* Taxonomy (Organisms in GenBank)
+
+In addition to these databases, Entrez provides access to many more databases to make a search in the bioinformatics field.
+
 ### Understanding the E-utilities Within Entrez
 
 #### The E-utilities Access Entrez Databases
