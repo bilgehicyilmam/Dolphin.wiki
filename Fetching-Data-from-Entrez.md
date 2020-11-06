@@ -48,7 +48,7 @@ print("List of IDs:", record["IdList"])
 List of IDs: ['MN114084.1', 'EF590893.1', 'EF590892.1', 'HQ620723.1']
 ````
 
-**Bio.Entrez.elink:** checks for the existence of Related Articles link from a list of one or more primary IDs.
+**Bio.Entrez.elink:** checks for the existence of a particular article and related articles link from a list of one or more primary IDs.
 
 ````
 from Bio import Entrez
