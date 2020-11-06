@@ -14,6 +14,7 @@
 ##### Total Duration: 15 hours
 
 * Fetched sample data by using Biopython. Written some functions with it. Also, made research about Biopython.
+* Made research about Web Annotation Data Model and its applications. Also, some tools to add an annotation to systems.
 * Used Hypothesis API and written some dummy codes with it. On the other hand, made a research about it.
 * Raised some elicitation questions to get a clear understanding of the project.
 
