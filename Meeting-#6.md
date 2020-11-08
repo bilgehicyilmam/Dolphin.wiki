@@ -28,4 +28,4 @@ We made a discussion about:
 
 **Participants:** Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe
 
-**Next Meeting:** Nov 7, 2020 - 20:00 - Lecture meeting via Hangout
+**Next Meeting:** Nov 7, 2020 - 20:00 - meeting via Hangout
