@@ -34,4 +34,4 @@ On the other hand, we discussed the responsible person for these issues.
 
 **Participants:** Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe
 
-**Next Meeting:** Nov 6, 2020 - Lecture meeting via Hangout
+**Next Meeting:** Nov 6, 2020 - meeting via Hangout
