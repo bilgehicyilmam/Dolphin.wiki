@@ -1,6 +1,6 @@
-##Swe 574: Project Briefing
+## Swe 574: Project Briefing
 
-Project Description
+### Project Description
 
 Scientific documents embody knowledge across time, disciplines, and regions. Authors refer
 to the same concepts with alternative terminology and have different styles of writing. It is
@@ -20,11 +20,14 @@ be provided information about synonyms if needed.
 This project will harvest information from PubMed and automatically annotate the content
 with predefined terms. The annotations will relate the content of articles to ontological concepts.
 
-##References
+### References
 
 [1] Paolo Ciccarese, Benjamin Young, and Robert Sanderson. Web annotation data model. W3C
 recommendation, W3C, February 2017. https://www.w3.org/TR/2017/REC-annotationmodel-20170223/.
+
 [2] F Mormann, M Bausch, S Knieling, and I Fried. Neurons in the human left amygdala automatically encode subjective value irrespective of task. Cerebral Cortex, 29(1):265–272, 2019.
+
 [3] U.S. National Library of Medicine National Center for Biotechnology Information. Entrez
 programming utilities help [internet].
+
 [4] National Library of Medicine. Unified medical language system.
