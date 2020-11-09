@@ -29,7 +29,11 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 5 h 30 mins
+* Fetched sample data from dbVar by using esearch and esummary utilities
+* Sample of web annotation usage with data retrival is examined.
+* Project description and requiremen elicitation questions are discussed
+* Research: Python development concepts and GNN
 
 
 ### Team Effort
