@@ -8,20 +8,24 @@
 ## Hasan
 #### Where are the pages to show annotations
 1. Where is the place to show annotations: listing page or detail page? (h)
-2. In one abstract, there might be a lot of annotations. Will we use Multiple JSON-LD scripts on the <head> section of the page? (h)
+2. In one abstract, there might be a lot of annotations. Will we use Multiple JSON-LD scripts on the <head> section of the page?
+
 #### Main search box
-- Only search term
+- search term, category
+
 #### Faceted Search
 - What are the facets?
   - Year
-  - 
+  - Abstract, Full text
 
-#### Article List
-- Properties?
-#### Article Detail
-- Properties?
+#### Properties
+- Article List  ( doi, title, abstract, ...)
+- Article Detail ( doi, title, abstract, ...)
+- Facets ( Year, abstract or full text, ... )
+
 #### Data to store
 - ontologies
 - article meta data ( title, doi, abstract )
+
 #### Annotations
 - inline or in <head> tag
