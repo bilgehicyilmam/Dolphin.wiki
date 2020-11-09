@@ -12,6 +12,8 @@
 
 #### 2. Main search box
 - search term, category
+- [link](https://wireframepro.mockflow.com/view/Ma4102b044e5ab5468d1d8b9cf3e4aee01598351100059)
+
 
 #### 3. Faceted Search
 - What are the facets?
