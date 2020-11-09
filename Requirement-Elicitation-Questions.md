@@ -6,26 +6,26 @@
 3. What is the system going to show to the end-user after the search is done? For example, the name of an article, publication date, authors, etc.
 
 ## Hasan
-#### Where are the pages to show annotations
-1. Where is the place to show annotations: listing page or detail page? (h)
-2. In one abstract, there might be a lot of annotations. Will we use Multiple JSON-LD scripts on the <head> section of the page?
+#### 1. Where are the pages to show annotations
+- Where is the place to show annotations: listing page or detail page? (h)
+- In one abstract, there might be a lot of annotations. Will we use Multiple JSON-LD scripts on the <head> section of the page?
 
-#### Main search box
+#### 2. Main search box
 - search term, category
 
-#### Faceted Search
+#### 3. Faceted Search
 - What are the facets?
   - Year
   - Abstract, Full text
 
-#### Properties
+#### 4. Properties
 - Article List  ( doi, title, abstract, ...)
 - Article Detail ( doi, title, abstract, ...)
 - Facets ( Year, abstract or full text, ... )
 
-#### Data to store
+#### 5. Data to store
 - ontologies
 - article meta data ( title, doi, abstract )
 
-#### Annotations
+#### 6. Annotations
 - inline or in <head> tag
