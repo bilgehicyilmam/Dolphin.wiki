@@ -20,7 +20,12 @@
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration: 
+##### Total Duration: 7 h 23 min
+* #15 Fetching Sample Data from PubMed - 30:00 min
+* #16 Implement Dummy Web Annotation - 02:33:45
+* #17 Requirement Elicitation related Questions - 01:00:00
+* Research: Git Branching - 01:37:58
+* Research: Git Teamwork - 01:26:29
 
 
 <u>**Kerem Mert Aksoy**</u>
