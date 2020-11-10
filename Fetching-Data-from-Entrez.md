@@ -117,3 +117,76 @@ Publication Date: 2010 Oct
 Author List: ['Van der Veen FM', 'Evers EA', 'Mies GW', 'Vuurman EF', 'Jolles J']
 Journal: J Psychopharmacol
 ````
+## Example 2
+
+Link
+- https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?
+
+Some Query String Parameters:
+- Retrieved data format:
+  - Default: xml
+  - &retmode=json
+  - &retmode=xml
+- Database
+  - &db=pubmed
+- Search Fields
+  - Default: all
+  - &field=title
+
+---
+
+* Database: `Pubmed`
+* Retrieval mode: `json`
+* Search Field: `id`
+* Output:  `the metadata of the article`
+
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pmc&id=3539452&retmode=json&tool=my_tool&email=my_email@example.com
+
+---
+
+* Database: `Pubmed`
+* Retrieval mode: `xml`
+* Search Field: `id`
+* Output:  `full text`
+
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4304705&tool=my_tool&email=my_email@example.com
+
+---
+
+* Database: `Pubmed`
+* Retrieval mode: `json`
+* Search Term: `left amygdala`
+* Search Field: `all fields`
+* Output:  `id lists for search result`
+
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term=left%5bamygdala
+
+---
+
+* Database: `Pubmed`
+* Retrieval mode: `json`
+* Search Id: `33152790`
+* Search Field: `all fields`
+
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&id=33152790
+
+---
+
+* Database: `Pubmed`
+* Retrieval mode: `json`
+* Search term: `asthma`
+* Search field: `all fields`
+* Search field: `title`
+
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term=asthma&field=title
+
+---
+
+* Database: `Pubmed`
+* Retrieval mode: `json`
+* Search term: `asthma`
+* Search field: `title`
+
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term=asthma&field=title
+
+---
