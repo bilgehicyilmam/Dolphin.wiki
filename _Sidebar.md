@@ -3,6 +3,8 @@
 
 [2. Requirement Elicitation Questions](https://github.com/HBilge/Dolphin/wiki/Requirement-Elicitation-Questions)
 
+[3. User Scenarios & Mockups](https://github.com/HBilge/Dolphin/wiki/User-Scenarios-&-Mockups)
+
 ### :earth_asia: Research
 
 [1. GIT as a Version Control System](https://github.com/HBilge/Group1/wiki/Git-as-a-Version-Control-System)
