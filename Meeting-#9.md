@@ -21,8 +21,8 @@ We made a discussion about:
 | __#__ | __Decision__  | __Responsible__      |__Deadline__   |__Status__   | 
 |----------|-----------------|---------------|---------------|-------------|
 |1| Each member create one user scenario. |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe|  Nov 13, 2020 | 
-|2| Draw mockups together   |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe    |  Nov 14, 2020 | 
-|2| Make a draft about requirements together   |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe    |  Nov 14, 2020 | 
+|2| Draw mockups together via Hangout |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe    |  Nov 14, 2020 | 
+|2| Make a draft about requirements together via Hangout  |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe    |  Nov 14, 2020 | 
 
 **Participants:** Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe
 
