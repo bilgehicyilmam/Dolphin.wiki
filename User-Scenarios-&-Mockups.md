@@ -4,7 +4,7 @@
 
 **User Role:** End-User
 
-**User Role Description:** Hayal is a third-year undergraduate student in the Department of Medicine at Bogazici University. She is 20 years old. As a medical student, she is fascinated by the working of the human body.  She loves helping people to live healthier and happier lives. Unfortunately, she is very anxious about Covid 19, since the coronavirus pandemic has caused more than a million deaths. That’s why she wants to analyze coronavirus and the long term effects in detail. She wants to learn the effects on the lungs.
+**User Role Description:** Hayal is a third-year undergraduate student in the Department of Medicine at Istanbul University. She is 20 years old. As a medical student, she is fascinated by the working of the human body.  She loves helping people to live healthier and happier lives. Unfortunately, she is very anxious about Covid 19, since the coronavirus pandemic has caused more than a million deaths. That’s why she wants to analyze coronavirus and the long term effects in detail. She wants to learn the effects on the lungs.
 
 **User Story:** As a user, I want to open a search engine and search the effects of coronavirus on just the lungs. Also, I want to read the full article.
 
