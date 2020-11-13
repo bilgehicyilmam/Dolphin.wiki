@@ -24,13 +24,15 @@ I can see all the articles that include just the lungs about Covid 19, and I can
 
 **User Role:** End-User
 
-**User Role Description:** Bill Gates is scientist.
+**User Role Description:** Bill Gates is a scientist.
 
-**User Story:** As a user, I wa
+**User Story:** As a user, I was...
 
-**Precondition:** User is on the main page.
+**Preconditions:** 
+* User has internet access.
+* User is on the main page.
 
-**Title:** ...
+**Steps:**
 1. User types on the search box "T cell"
 2. User press the enter button.
 3. User subscribes to this post to get notifications
