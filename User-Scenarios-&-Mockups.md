@@ -20,13 +20,17 @@
 
 I can see all the articles that include just the lungs about Covid 19, and I can open the full article to read it.
 
-### Scenario #2
+### Scenario #2 Rebecca
 
-**User Role:** End-User
+**User Role:** End-User.
 
-**User Role Description:** Bill Gates is a scientist.
+**Rebecca's Story:**
 
-**User Story:** As a user, I was...
+Thinking of the humanities future is a big part of my life; besides climate change, there are more dangerous challenges such as epidemics. The idea of contributing to humanity makes me more connected to the world.
+
+I regularly talk to my co-workers about how we quickly respond to a pandemic. We're constantly looking for the big-picture to create a world-wide plan, but lately, it seems a little tough to do that. Everything seems to have a "filter bubble" effect, and we keep the argument with excel tables.
+
+I really enjoy finding new articles that match my research areas. I wish there were a way to find more articles in the quickest way and more visualization relating to those articles without having to rely on new visual reports.
 
 **Preconditions:** 
 * User has internet access.
@@ -35,8 +39,8 @@ I can see all the articles that include just the lungs about Covid 19, and I can
 **Steps:**
 1. User types on the search box "T cell"
 2. User press the enter button.
-3. User subscribes to this post to get notifications
+3. User sees selected articles and choose a year to narrow the result.
 
 **Acceptance Criteria**
 
-User shall be able to see publications numbers by month and year.
+User shall be able to see publications numbers by year.
