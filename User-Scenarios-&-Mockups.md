@@ -20,3 +20,19 @@
 
 I can see all the articles that include just the lungs about Covid 19, and I can open the full article to read it.
 
+### Scenario #2
+
+**User Role:** End-User
+
+**User Role Description:** preparing.
+
+**User Story:** As a user, I ...
+
+**Precondition:** ...
+
+**Title:** ...
+1.	...
+
+**Acceptance Criteria**
+
+...
