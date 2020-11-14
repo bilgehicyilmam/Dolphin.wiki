@@ -41,7 +41,10 @@ I really enjoy finding new articles that match my working areas. I wish there we
 1. User types on the search box "T cell"
 2. User press the enter button.
 3. User sees selected articles and choose a year to narrow the result.
-4. To be sure if an article is related to the topic, she clicks on annotations which are highlighted in the abstract; thus, she can be sure that the searched item is the correct word.
+4. To be sure if an article is related to the topic, she clicks on annotations which are highlighted in the abstract; thus, she can be sure that the searched item is in the correct wording form considering the terminology.
+5. User clicks on the first article.
+6. User retrieves full abstract with annotations.
+7. User clicks "read full article" button.
 
 **Acceptance Criteria**
 
