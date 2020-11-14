@@ -1,6 +1,6 @@
 # User Scenarios
 
-### Scenario 1
+### Scenario #1
 
 **User Role:** End-User
 
@@ -14,11 +14,16 @@
 1.	She writes “lungs” into the search bar, and clicks on the search button.
 2.	She glanced at the abstract of the first article which includes serious pneumonia, the case of lungs filled with fluid and debris.
 3.	She clicks on the article.
-4.	After the full article opens on the page, she reads the article that includes author list, publication date, references, publication journal as well.
+4.	After the full abstract opens on the page, she clicks on the "read full article" button.
+5. She reads the article that includes author list, publication date, references, publication journal as well.
+6. After reading the full article, she returns back to the homepage.
+7. She makes a new search for nails.
+8. Since "nails" don't exist in the word dictionary for our concept Covid 19, she sees a warning "no publications found".
+
 
 **Acceptance Criteria**
 
-I can see all the articles that include just the lungs about Covid 19, and I can open the full article to read it.
+I can see all the articles that include just the lungs about Covid 19, and I can open the full article to read it. I can not see the articles that include "nails".
 
 ### Scenario #2 Rebecca
 
