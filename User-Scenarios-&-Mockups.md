@@ -107,10 +107,12 @@ User made 4 searches about his interested questions, and on 2 of his searches he
 ## Mockup #4
 ![Web 1920 – 4](https://user-images.githubusercontent.com/25805267/99155459-28d10100-26c9-11eb-9f15-bc3ac7195914.png)
 ## Mockup #5
-![Web 1920 – 5](https://user-images.githubusercontent.com/25805267/99155460-2b335b00-26c9-11eb-9443-dc4a6aabeaf4.png)
-## Mockup #6
-![Web 1920 – 6](https://user-images.githubusercontent.com/25805267/99155461-2bcbf180-26c9-11eb-95c6-63701f306a20.png)
-## Mockup #7
 ![Web 1920 – 7](https://user-images.githubusercontent.com/25805267/99155463-2c648800-26c9-11eb-9c66-78ee093ead49.png)
-## Mockup #8
+## Mockup #6
 ![Web 1920 – 8](https://user-images.githubusercontent.com/25805267/99155464-2ec6e200-26c9-11eb-8250-a90c901ba084.png)
+## Mockup #7
+![Web 1920 – 5](https://user-images.githubusercontent.com/25805267/99155460-2b335b00-26c9-11eb-9443-dc4a6aabeaf4.png)
+## Mockup #8
+![Web 1920 – 6](https://user-images.githubusercontent.com/25805267/99155461-2bcbf180-26c9-11eb-95c6-63701f306a20.png)
+
+[Presentation](https://xd.adobe.com/view/59b2b062-214f-4a29-8813-6b9e3fd4a621-0ce1/)
