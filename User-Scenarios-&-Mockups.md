@@ -24,11 +24,11 @@ I can see all the articles that include just the lungs about Covid 19, and I can
 
 **Rebecca's Story:**
 
-Thinking of the humanities future is a big part of my life; besides climate change, there are more dangerous challenges such as epidemics. The idea of contributing to humanity makes me more connected to the world.
+I am an American business magnate, software developer, and philanthropist. Thinking of the humanities future is a big part of my life; besides climate change, there are more dangerous challenges such as epidemics. The idea of contributing to humanity makes me more connected to the world.
 
-I regularly talk to my co-workers about how we quickly respond to a pandemic. We're constantly looking for the big-picture to create a world-wide plan, but lately, it seems a little tough to do that. Everything seems to have an "information pollution" and needs to spend too much time to visualize the data, and we keep the argument with excel tables.
+I regularly talk to my co-workers about how we quickly respond to a pandemic. We're constantly looking for the big-picture to create a world-wide plan, but lately, it seems a little tough to do that. Everything seems to have an "information pollution" and needs to spend too much time to visualize the data, and therefore, we keep the argument with excel tables.
 
-I really enjoy finding new articles that match my research areas. I wish there were a way to find more related articles in the quickest way and more visualization relating to those articles without waiting for new visual reports.
+I really enjoy finding new articles that match my working areas. I wish there were a way to find more related articles in the quickest way and more visualization relating to those articles without waiting for new visual reports.
 
 **User Role:** End-User.
 
