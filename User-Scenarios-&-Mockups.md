@@ -50,22 +50,39 @@ User shall be able to see publications numbers by year.
 
 **User Role:** End-User.
 
-Ahmet is a nurse who is frequently working with obstetricians. Since the Covid-19 has become a pandemic, more and more children are born with their mother's already are being infected by Covid-19. Although obstetricians are researching about Covid-19 effects and preventions on new-borns, as a nurse, Ahmet also wants to gain knowledge about it to be aware of this phenomena as a professional. He wants to learn more about Personal Protective Equipments (PPEs) to be confident about when to wear yellow isolation gowns or blue isolation gowns etc. He, obviously, cares about hygiene but he is also wondering what is more can be done during the Covid-19 pandemic to protect the newborns. He also wonders the effects of Covid-19 infecteed mother on between premature babies and the newborn normal babies, to learn more and be certain if any different treatment is needed on premature babies. And finally he personally wonders whether if a Covid-19 infected mother should give a normal birth or cesarian birth.
+Ahmet is a nurse who is frequently working with obstetricians. Since the Covid-19 has become a pandemic, more and more children are born with their mother's already are being infected by Covid-19. Although obstetricians are researching about Covid-19 effects and preventions on new-borns, as a nurse, Ahmet also wants to gain knowledge about it to be aware of this phenomena as a professional. He wants to learn more about Personal Protective Equipments (PPEs) to be confident about when to wear yellow isolation gowns or blue isolation gowns etc. He, obviously, cares about hygiene but he is also wondering what is more can be done during the Covid-19 pandemic to protect the newborns. He also wonders the effects of Covid-19 infected mother on between premature babies and the newborn normal babies, to learn more and be certain if any different treatment is needed on premature babies. And finally he personally wonders whether if a Covid-19 infected mother should give a normal birth or cesarian birth. 
 
 
 **Preconditions:** 
 * User can do research during his free hours on shift at the hospital since he does not have any internet access at home.
 * He uses a computer which is connected to hospital's network.
+* He already typed Covid 19 on the search field and clicked on the search button this retrieved around 70k documents.
 
 
 **Steps:**
 1. User has selected all available texts and publication day from 2010 to 2018
-2. User typed Covid 19 on the search field.
+2. User typed again "Covid 19" on the search field.
 3. User recognized that very few studies (18) have been done about Covid-19 between 2010 and 2018/
 4. User checks these studies and become certain that they are not related to Covid 19. (This gives an insight to the user that almost all studies regarding Covid 19 are done after 2019.)
-5. User enters PPE, Covid-19 and obstetrics on the search field and searched all texts. The search retrieves 43 results. Only 3 of them are directly related to all 3 items. Mostly retrieved documents are about Covid-19 and obstetrics. Few documents are directly related to PPEs.
-6. 
+5. User enters "PPE, Covid-19 and obstetrics" with spaces on the search field, selected all texts, clicked on the button and retrieved searched documents. The search retrieves 43 abstract results. Only 3 of them are directly related to all 3 items. Mostly retrieved documents are about Covid-19 and obstetrics. Few documents are directly related only to PPEs.
+6. User clicks on the 2nd article (out of 3 articles which are related to all searched items) and gain knowledge.
+7. User wants to make another search and returns back to the home page.
+8. User enters "Covid 19, hygiene and newborn" on the search field and enters the search button.
+9. 21 article abstracts are returned. Most of them are related to searched items and user clicks on article titles.
+10. User opens the abstracts on new tab and returns to the home page.
+11. User enters "premature birth covid-19" on the search field and enters the search button.
+12. 55 article abstracts are return and only 2 of them were related to "premature birth and covid-19".
+13. User was not satisfied with the article concepts, and considers to change search items to reach the desired search.
+14. User enters "early birth cases covid-19" on search field and clicked button.
+15. User still was not satisfied with the search and gives up on it.
+16. User typed "cesarian birth covid-19" on search field and clicked search button.
+17. No documents were retrieved.
+18. User recognizes he made a typo and typed "cesarean birth covid-19" on search field and clicked the search button.
+19. User was not satisfied with the 73 results, and recognizes on one abstract that cesarean section is used.
+20. User typed "cesarean section covid-19" on search field and clicked the search button.
+21. 107 articles were retrieved and interested ones are right clicked and opened in new tab.
+
 
 **Acceptance Criteria**
 
-User made 4 searchers about his interested questions, and found some articles more related to only 3 of them.
+User made 4 searches about his interested questions, and on 2 of his searches he found more related articles about his search and on his 2 searches he founds less articles.
