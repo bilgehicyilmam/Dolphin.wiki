@@ -33,18 +33,19 @@ I really enjoy finding new articles that match my working areas. I wish there we
 **User Role:** End-User.
 
 **Preconditions:** 
-* User is at work on her free
-* User is on the main page of the application.
-* User uses notebook, not a mobile device.
+* User is at work in her free time.
+* User is on the main page of the web application.
+* User uses a notebook, not a mobile device.
 
 **Steps:**
 1. User types on the search box "T cell"
 2. User press the enter button.
 3. User sees selected articles and choose a year to narrow the result.
+4. To be sure if an article is related to the topic, she clicks on annotations which are highlighted in the abstract; thus, she can be sure that the searched item is the correct word.
 
 **Acceptance Criteria**
 
-User shall be able to see publications numbers by year.
+User can see T-cell related publications and auto-annotations.
 
 ### Scenario #3
 
