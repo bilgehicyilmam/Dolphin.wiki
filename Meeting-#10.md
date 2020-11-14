@@ -19,10 +19,9 @@ We made a discussion about:
 
 | __#__ | __Decision__  | __Responsible__      |__Deadline__   |__Status__   | 
 |----------|-----------------|---------------|---------------|-------------|
-|1| Each member create one user scenario. |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe|  Nov 14, 2020 | 
-|2| Draw mockups together via Hangout |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe    |  Nov 14, 2020 | 
-|2| Make a draft about requirements together via Hangout  |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe    |  Nov 14, 2020 | 
+|1| Requirements will be elicitated as a team. |  Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe|  Nov 16, 2020 | 
+
 
 **Participants:** Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe
 
-**Next Meeting:** Nov 14, 2020 - 17:00 - Lecture meeting via Hangout
+**Next Meeting:** Nov 15, 2020 - 19:00 - Lecture meeting via Hangout
