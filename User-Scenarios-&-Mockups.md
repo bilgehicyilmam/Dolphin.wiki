@@ -98,6 +98,10 @@ User can see T-cell related publications and auto-annotations.
 
 User made 4 searches about his interested questions, and on 2 of his searches he found more related articles about his search and on his 2 searches he founds less articles.
 
+# Mockups
+
+Mockups can be reached from this [link](https://xd.adobe.com/view/59b2b062-214f-4a29-8813-6b9e3fd4a621-0ce1/) as well.
+
 ## Mockup #1
 ![Web 1920 – 1](https://user-images.githubusercontent.com/25805267/99155453-240c4d00-26c9-11eb-8494-767f7abfea06.png)
 ## Mockup #2
@@ -115,4 +119,3 @@ User made 4 searches about his interested questions, and on 2 of his searches he
 ## Mockup #8
 ![Web 1920 – 6](https://user-images.githubusercontent.com/25805267/99155461-2bcbf180-26c9-11eb-95c6-63701f306a20.png)
 
-[Presentation](https://xd.adobe.com/view/59b2b062-214f-4a29-8813-6b9e3fd4a621-0ce1/)
