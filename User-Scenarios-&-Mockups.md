@@ -63,7 +63,8 @@ Ahmet is a nurse who is frequently working with obstetricians. Since the Covid-1
 2. User typed Covid 19 on the search field.
 3. User recognized that very few studies (18) have been done about Covid-19 between 2010 and 2018/
 4. User checks these studies and become certain that they are not related to Covid 19. (This gives an insight to the user that almost all studies regarding Covid 19 are done after 2019.)
-5.
+5. User enters PPE, Covid-19 and obstetrics on the search field and searched all texts. The search retrieves 43 results. Only 3 of them are directly related to all 3 items. Mostly retrieved documents are about Covid-19 and obstetrics. Few documents are directly related to PPEs.
+6. 
 
 **Acceptance Criteria**
 
