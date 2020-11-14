@@ -22,8 +22,6 @@ I can see all the articles that include just the lungs about Covid 19, and I can
 
 ### Scenario #2 Rebecca
 
-**User Role:** End-User.
-
 **Rebecca's Story:**
 
 Thinking of the humanities future is a big part of my life; besides climate change, there are more dangerous challenges such as epidemics. The idea of contributing to humanity makes me more connected to the world.
@@ -32,9 +30,12 @@ I regularly talk to my co-workers about how we quickly respond to a pandemic. We
 
 I really enjoy finding new articles that match my research areas. I wish there were a way to find more related articles in the quickest way and more visualization relating to those articles without waiting for new visual reports.
 
+**User Role:** End-User.
+
 **Preconditions:** 
 * User has internet access.
-* User is on the main page.
+* User is on the main page of the application.
+* User uses notebook, not a mobile device.
 
 **Steps:**
 1. User types on the search box "T cell"
