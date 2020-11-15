@@ -17,13 +17,13 @@
 
 <u>**Hasan Gökçe**</u>
 ##### Total Duration: 10 h 33 min
-#22 Create Mockups 04:00:00
-#21 Create Three Different User Scenario 02:23:19
-#25 Create Requirements Draft #1 01:45:00
-#24 Work on User Scenarios with Team 01:45:00
-#18 Do Research on Graph Neural Network 30:00 min
-#20 Move Research Results to the Wiki 05:02 min
-#23 Update Slack's Channels 04:51 min
+* #18 Do Research on Graph Neural Network 30:00 min
+* #20 Move Research Results to the Wiki 05:02 min
+* #21 Create Three Different User Scenario 02:23:19
+* #22 Create Mockups 04:00:00
+* #23 Update Slack's Channels 04:51 min
+* #24 Work on User Scenarios with Team 01:45:00
+* #25 Create Requirements Draft #1 01:45:00
 
 
 <u>**Kerem Mert Aksoy**</u>
