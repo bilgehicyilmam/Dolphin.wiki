@@ -1,0 +1,34 @@
+# Weekly Effort
+
+## Week 3
+### Date: Nov 10,2020 - Nov 16,2020
+
+| __Type Of Work__  | __Task__ | __Status__ | 
+|-----------------|---------------|---------------|
+| Fetching Data from Database |  Fetch Data from Entrez Database PubMed |   |  
+| Requirement Elicitation |  Raise Requirement Elicitation Questions|  |   
+| W3C Web Annotation Data Model |  Write Dummy Codes for Applying Web Annotation Data Model |  |  
+
+<u>**Bilge Hiçyılmam**</u>
+
+##### Total Duration: 
+
+
+
+<u>**Hasan Gökçe**</u>
+##### Total Duration: 10 h 33 min
+#22 Create Mockups 04:00:00
+#21 Create Three Different User Scenario 02:23:19
+#25 Create Requirements Draft #1 01:45:00
+#24 Work on User Scenarios with Team 01:45:00
+#18 Do Research on Graph Neural Network 30:00 min
+#20 Move Research Results to the Wiki 05:02 min
+#23 Update Slack's Channels 04:51 min
+
+
+<u>**Kerem Mert Aksoy**</u>
+##### Total Duration: 
+
+
+
+### Team Effort
