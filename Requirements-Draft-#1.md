@@ -12,7 +12,7 @@
 10. User shall be able to make faceted search based on publication date, location and the categories such as Anotomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
 11. The system shall be able to provide graphical visual of the articles based on their publication date.
 12. User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
-
+13. The system shall be able to list 10 abstracts per page and depict the number of all found abstracts at the top and bottom of the each page.
 
 #Non-functional Requirements
 
