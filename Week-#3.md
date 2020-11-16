@@ -29,9 +29,12 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration: 
+##### Total Duration: 9 h 13 min
 
-
+* #21 Create Three Different User Scenario 01:43:57
+* #22 Create Mockups 04:00:00
+* #24 Work on User Scenarios with Team 01:45:00
+* #25 Create Requirements Draft #1 01:45:00
 
 ### Team Effort
 
