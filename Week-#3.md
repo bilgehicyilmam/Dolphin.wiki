@@ -34,3 +34,5 @@
 
 
 ### Team Effort
+
+We completed the user scenarios, mockups and requirements (a draft) as a team together.
