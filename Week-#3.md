@@ -11,9 +11,11 @@
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 
+##### Total Duration: 6 hours
 
-
+1. Created a user scenario by myself, and as team we organized all three scenarios together.
+2. Created requirements draft as a team together.
+3. Created mockups with a team together.
 
 <u>**Hasan Gökçe**</u>
 ##### Total Duration: 10 h 33 min
