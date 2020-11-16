@@ -5,9 +5,9 @@
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
-| Fetching Data from Database |  Fetch Data from Entrez Database PubMed |   |  
-| Requirement Elicitation |  Raise Requirement Elicitation Questions|  |   
-| W3C Web Annotation Data Model |  Write Dummy Codes for Applying Web Annotation Data Model |  |  
+| Fetching Data from Database |  Fetch Data from Entrez Database PubMed | Completed  |  
+| Requirement Elicitation |  Raise Requirement Elicitation Questions| Completed    |   
+| W3C Web Annotation Data Model |  Write Dummy Codes for Applying Web Annotation Data Model | Completed   |  
 
 <u>**Bilge Hiçyılmam**</u>
 
