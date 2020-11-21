@@ -16,10 +16,12 @@ This chapter describes the functional requirements of the application. First, we
 1. User shall be able to see created dimensions on the screen.
 1. User shall be able to update dimensions.
 1. User shall be able to delete the desired dimensions.
+1. User shall be able to activate or deactivate a dimension.
 
 ## 4.3. Article List
 1. The system shall be able to retrieve abstracts, author lists, and titles related to the searched input from the user.
-1. The system shall be able to retrieve abstracts related to the user search which is made by multiple words and these retrieved abstracts shall also be related to the both words that are queried. 
+1. The system shall be able to retrieve abstracts related to the user search.
+1. The system shall retrieve abstracts related to all desired dimensions.
 1. User shall be able to click on one of the desired titles that are retrieved and access to its full abstract.
 1. The system shall link the DOI info as the "Read Full Article" link for the user.
 1. User shall be able to access to the full article via the "Read Full Article" link from the full abstract page.
