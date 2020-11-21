@@ -38,3 +38,5 @@ This chapter describes the functional requirements of the application. First, we
 # 5. Non-functional Requirements
 
 1. System shall be available via Docker infrastructure.
+1. System shall be able to handle errors.
+1. System shall have unit tests.
