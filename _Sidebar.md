@@ -1,7 +1,7 @@
 ### :scroll: Documentation
 [1. Project Description](https://github.com/HBilge/Dolphin/wiki/Project-Description)
 
-[2. Software Requirements Specification (SRS) Document](https://github.com/HBilge/Dolphin/wiki/Software-Requirement-Specification)
+[2. Software Requirements Specification (SRS) Document](https://github.com/HBilge/Dolphin/wiki/Software-Requirements-Specification-(SRS)-Document)
 > [2.1. Requirement Elicitation Questions](https://github.com/HBilge/Dolphin/wiki/Requirement-Elicitation-Questions)
 
 > [2.2. Requirements Draft #1](https://github.com/HBilge/Dolphin/wiki/Requirements-Draft-%231)
