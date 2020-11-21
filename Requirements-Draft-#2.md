@@ -1,3 +1,34 @@
+# 2.Target
+
+This chapter includes the target audience and the application domains of the system.
+
+## 2.1 Users
+
+The users of the system can be grouped into 2 categories: end-user and developer.
+
+**Name:** End-user
+
+**Description:** End-users use the system to search for articles in the Covid 19 medical domain.
+
+**Name:** Developer
+
+**Description:** Developers provide applications, necessary updates by receiving feedback from the end-users. They are responsible for adding new articles to the system periodically.
+
+## 2.2. System Areas and Domains
+
+The system targets a medical domain, in particular Covid 19. The articles are about domain-specific concepts such as those that relate to anatomy, disease, and patients. 
+
+| __#__  | __Description__ | 
+|-----------------|---------------|
+|  **Area** |  **Data Analysis (Text Analysis)** |  
+|  **Description** |  Since the amount of data is huge in the biomedical field, it is possible to derive meaningful information with proper data analysis. Efficient analysis and interpretation of complex data can improve public health. With the purpose of revolutionizing the medical treatments for Covid 19, the system focuses on giving insight into the disease. |  
+|  **Domain** |  Medicine |  
+|  **Area** |  **Search Data** |  
+|  **Description** |  To support research during the Covid 19 outbreak, we aim to provide the latest scientific articles about the field. Researchers can find any Covid 19 related publications by typing queries into the search field. The system targets to enhance productivity for the biomedical field by systematically delivering critical information. |  
+|  **Domain** |  Medicine |  
+
+
+
 # 4. Functional Requirements
 
 This chapter describes the functional requirements of the application. First, we describe the content of the data. Then, the search functionalities of the application. Next, the presentation way of the results.
