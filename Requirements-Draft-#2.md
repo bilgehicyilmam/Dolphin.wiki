@@ -22,7 +22,7 @@ This chapter describes the functional requirements of the application.
 11. They system will direct the user to the webpage where the full article is published if the user clicks on "Read Full Article" button from the full abstract page.
 12. The system shall auto-annotate the searched words, their synonyms and all related medical words from the retrieved abstracts and the retrieved full abstracts.
 
-# 4.5. Results
+## 4.5. Results
 13. User shall be able to make faceted search based on publication date, location and the categories such as Anotomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
 14. The system shall be able to provide graphical visual of the articles based on their publication date.
 15. User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
