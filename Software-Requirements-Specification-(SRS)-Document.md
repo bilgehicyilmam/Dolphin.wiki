@@ -52,44 +52,79 @@ The system targets a medical domain, in particular Covid 19. The articles are ab
 This chapter describes the functional requirements of the application. First, we describe the content of the data. Then, the search functionalities of the application. Next, the presentation way of the results.
 
 ### 3.1. Database Content
+
 3.1.1. The system shall provide only Covid-19 articles.
+
 3.1.2. The system shall make daily updates for new articles.
 
 ### 3.2. Search Usage
-##### 3.2.1. The system shall provide a search field. #####
+
+3.2.1. The system shall provide a search field.
+
 3.2.2. User shall be able to input data on the search field.
+
 3.2.3. User shall be able to input multiple words in the search field.
+
 3.2.4. User shall be able to search for articles based on the data s/he inputs.
+
 3.2.5. User shall be able to create another search field to expand the search on the new dimension.
+
 3.2.6. User shall be able to create multiple dimensions.
+
 3.2.7. User shall be able to see created dimensions on the screen.
+
 3.2.8. User shall be able to update dimensions.
+
 3.2.9. User shall be able to delete the desired dimensions.
+
 3.2.10. User shall be able to add new words on dimensions.
+
 3.2.11. User shall be able to delete new words on dimensions.
 
 ### 3.3. Article List
+
 3.3.1. The system shall be able to retrieve abstracts, author lists, and titles related to the searched input from the user.
+
 3.3.2. The system shall retrieve abstracts related to all desired dimensions.
+
 3.3.3. User shall be able to click on one of the desired titles that are retrieved and access to its full abstract.
+
 3.3.4. The system shall link the DOI info as the "Read Full Article" link for the user.
+
 3.3.5. User shall be able to access to the full article via the "Read Full Article" link from the full abstract page.
 
 ### 3.4. Article Detail
-3.4.1. The system will direct the user to the webpage where the full article is published if the user clicks on the "Read Full Article" button from the full abstract page.
+
+3.4.1. The system will direct the user to the webpage where the full article is published if the user clicks on the "Read Full Article" button from the 
+
+full abstract page.
+
 3.4.2. The system shall auto-annotate the searched words, their synonyms, and all related medical words.
+
 ### 3.5. Presenting Results
-3.5.1. User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
+
+3.5.1. User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, 
+
+Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
+
 3.5.2. The system shall be able to provide a graphical visualization of the articles based on their publication date.
+
 3.5.3. User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
+
 3.5.4 The system shall be able to list 10 abstracts per page and depict the number of all found abstracts at the top and bottom of each page.
 
 ## 4. Non-functional Requirements
 
 4.1  Application should be available online for an ordinary web browser with a well-designed user interface.
+
 4.2. Main programming language shall be Python, external libraries shall be used for API search and frontend design.
+
 4.3. An average user shall be able to use all features of the application.
+
 4.4. A computation time shall be less than 10 seconds for the end-user.
+
 4.5. System shall be available via Docker infrastructure.
+
 4.6. System shall be able to handle errors.
+
 4.7. System shall have unit tests to provide software quality.
