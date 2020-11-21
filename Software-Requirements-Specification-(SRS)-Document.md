@@ -57,7 +57,7 @@ This chapter describes the functional requirements of the application. First, we
 
 **3.1.2.** The system shall make daily updates for new articles.
 
-### 3.2. Search Usage
+### 3.2. Search
 
 **3.2.1.** The system shall provide a search field.
 
@@ -81,6 +81,8 @@ This chapter describes the functional requirements of the application. First, we
 
 **3.2.11.** User shall be able to delete new words on dimensions.
 
+**3.2.12.** User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
+
 ### 3.3. Article List
 
 **3.3.1.** The system shall be able to retrieve abstracts, author lists, and titles related to the searched input from the user.
@@ -91,23 +93,19 @@ This chapter describes the functional requirements of the application. First, we
 
 **3.3.4.** The system shall link the DOI info as the "Read Full Article" link for the user.
 
-**3.3.5.** User shall be able to access to the full article via the "Read Full Article" link from the full abstract page.
+**3.3.5.** The system will direct the user to the webpage where the full article is published if the user clicks on the "Read Full Article" button from the full abstract page.
 
 ### 3.4. Article Detail
 
-**3.4.1.** The system will direct the user to the webpage where the full article is published if the user clicks on the "Read Full Article" button from the full abstract page.
+**3.4.1.** The system shall auto-annotate the searched words, their synonyms, and all related medical words.
 
-**3.4.2.** The system shall auto-annotate the searched words, their synonyms, and all related medical words.
+### 3.5. Results
 
-### 3.5. Presenting Results
+**3.5.1.** The system shall be able to provide a graphical visualization of the articles based on their publication date.
 
-**3.5.1.** User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
+**3.5.2.** User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
 
-**3.5.2.** The system shall be able to provide a graphical visualization of the articles based on their publication date.
-
-**3.5.3.** User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
-
-**3.5.4.** The system shall be able to list 10 abstracts per page and depict the number of all found abstracts at the top and bottom of each page.
+**3.5.3.** The system shall be able to list 10 abstracts per page and depict the number of all found abstracts at the top and bottom of each page.
 
 ## 4. Non-functional Requirements
 
@@ -124,3 +122,10 @@ This chapter describes the functional requirements of the application. First, we
 **4.6.** System shall be able to handle errors.
 
 **4.7.** System shall have unit tests to provide software quality.
+
+**4.8.** System shall use W3C Web Annotation Data Model.
+
+**4.9.** System shall retrieve data from Entrez.
+
+**4.10.** System shall use UMLS for annotations.
+
