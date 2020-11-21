@@ -4,6 +4,7 @@ This chapter describes the functional requirements of the application. First, we
 
 ## 4.1. Database Content
 1. The system shall provide only Covid-19 articles.
+1. The system shall update the database daily for new articles.
 
 ## 4.2. Search Usage
 1. The system shall provide search field.
