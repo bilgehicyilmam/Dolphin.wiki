@@ -1,5 +1,3 @@
-# Software Requirements Specification (SRS) Document
-
 ## Executive Summary
 Group Dolphin is a project group formed by the instructor Suzan Uskudarli for the course SWE 574 Software Engineering as a Team. Its members are, also the students of the course; Bilge Hicyilmam, Hasan Gokce and Kerem Mert Aksoy. The aim of the group, as a project, is to successfully extract information from scientific documents in Medical Domain and process these documents to identify domain specific concepts such as those that relate to anatomy, disease, and patients.
 This SRS document is a product of decisions taken throughout the meetings which are both held internally with the team members and externally between our customer – Suzan Uskudarli and the GD (Group Dolphin) team. These meetings are held between 26th of Oct 2020 up to this date; 21st of Nov 2020 and they will continue being held until 1st of Feb 2021. There were 12 internal and 4 external meetings are completed up to this point. 
