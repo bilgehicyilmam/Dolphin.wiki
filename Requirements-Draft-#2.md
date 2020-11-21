@@ -70,6 +70,8 @@ This chapter describes the functional requirements of the application. First, we
 
 1. Application should be available online for an ordinary web browser with a well-designed user interface.
 1. Main programming language shall be Python, external libraries shall be used for API search and frontend design.
+1. An average user shall be able to use all features of the application.
+1. A computation time shall be less than 10 seconds for the end-user.
 1. System shall be available via Docker infrastructure.
 1. System shall be able to handle errors.
 1. System shall have unit tests to provide software quality.
