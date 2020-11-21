@@ -32,7 +32,7 @@ The users of the system can be grouped into 2 categories: end-user and developer
 
 **Description:** Developers provide applications, necessary updates by receiving feedback from the end-users. They are responsible for retrieving new articles to the system periodically.
 
-### 2.2. System Areas and Domains
+### 2.2. Areas and Domains
 
 The system targets a medical domain, in particular Covid 19. The articles are about domain-specific concepts such as those that relate to anatomy, disease, and patients. 
 
