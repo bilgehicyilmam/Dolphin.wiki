@@ -7,13 +7,18 @@ This chapter describes the functional requirements of the application. First, we
 1. The system shall make daily updates for new articles.
 
 ## 4.2. Search Usage
-1. The system shall provide search field.
+1. The system shall provide a search field.
 1. User shall be able to input data on the search field.
 1. User shall be able to input multiple words in the search field.
-1. User shall be able to search articles based on the data s/he inputs.
+1. User shall be able to search for articles based on the data it inputs.
+1. User shall be able to create a word list to create a dimension.
+1. User shall be able to create multiple dimensions.
+1. User shall be able to see created dimensions on the screen.
+1. User shall be able to update dimensions.
+1. User shall be able to delete the desired dimensions.
 
 ## 4.3. Article List
-1. The system shall be able to retrieve abstracts, author lists and titles related to the searched input from the user.
+1. The system shall be able to retrieve abstracts, author lists, and titles related to the searched input from the user.
 1. The system shall be able to retrieve abstracts related to the user search which is made by multiple words and these retrieved abstracts shall also be related to the both words that are queried. 
 1. User shall be able to click on one of the desired titles that are retrieved and access to its full abstract.
 1. The system shall link the DOI info as the "Read Full Article" link for the user.
