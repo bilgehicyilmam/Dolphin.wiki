@@ -1,11 +1,11 @@
 # 4. Functional Requirements
 
-This chapter describes the functional requirements of the application. First, we describe the content of the data. Then, the search functionalities of the application. Next, the result requirements.
+This chapter describes the functional requirements of the application. First, we describe the content of the data. Then, the search functionalities of the application. Next, the presentation way of the results.
 
 ## 4.1. Database Content
 1. The system shall provide only Covid-19 articles.
 
-## 4.2. Search
+## 4.2. Search Usage
 2. The system shall provide search field.
 3. User shall be able to input data on the search field.
 4. User shall be able to input multiple words in the search field.
@@ -22,7 +22,7 @@ This chapter describes the functional requirements of the application. First, we
 11. They system will direct the user to the webpage where the full article is published if the user clicks on "Read Full Article" button from the full abstract page.
 12. The system shall auto-annotate the searched words, their synonyms and all related medical words from the retrieved abstracts and the retrieved full abstracts.
 
-## 4.5. Results
+## 4.5. Presenting Results
 13. User shall be able to make faceted search based on publication date, location and the categories such as Anotomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
 14. The system shall be able to provide graphical visual of the articles based on their publication date.
 15. User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
