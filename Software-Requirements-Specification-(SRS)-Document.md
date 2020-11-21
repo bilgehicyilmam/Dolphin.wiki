@@ -95,17 +95,13 @@ This chapter describes the functional requirements of the application. First, we
 
 ### 3.4. Article Detail
 
-3.4.1. The system will direct the user to the webpage where the full article is published if the user clicks on the "Read Full Article" button from the 
-
-full abstract page.
+3.4.1. The system will direct the user to the webpage where the full article is published if the user clicks on the "Read Full Article" button from the full abstract page.
 
 3.4.2. The system shall auto-annotate the searched words, their synonyms, and all related medical words.
 
 ### 3.5. Presenting Results
 
-3.5.1. User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, 
-
-Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
+3.5.1. User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
 
 3.5.2. The system shall be able to provide a graphical visualization of the articles based on their publication date.
 
