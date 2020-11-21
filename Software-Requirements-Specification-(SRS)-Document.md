@@ -30,7 +30,7 @@ The users of the system can be grouped into 2 categories: end-user and developer
 
 **Name:** Developer
 
-**Description:** Developers provide applications, necessary updates by receiving feedback from the end-users. They are responsible for adding new articles to the system periodically.
+**Description:** Developers provide applications, necessary updates by receiving feedback from the end-users. They are responsible for retrieving new articles to the system periodically.
 
 ### 2.2. System Areas and Domains
 
