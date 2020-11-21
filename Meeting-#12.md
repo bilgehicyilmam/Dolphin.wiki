@@ -15,6 +15,7 @@
 2. Bilge is responsible for the target audience, application areas, and domains.
 3. Mert is responsible for the executive summary, project aims, conclusions, user cases.
 4. We will decide on a Sunday meeting for project setup.
+5. We have worked on SRS document together as a team after working individually.
 
 | __#__ | __Decision__  | __Responsible__      |__Deadline__   |
 |----------|-----------------|---------------|---------------|
