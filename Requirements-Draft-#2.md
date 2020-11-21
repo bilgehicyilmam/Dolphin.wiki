@@ -18,7 +18,7 @@ This chapter describes the functional requirements of the application.
 9. The system shall link the DOI info as the "Read Full Article" link for the user.
 10. User shall be able to access to the full article via the "Read Full Article" link from the full abstract page.
 
-# 4.4. Article Detail
+## 4.4. Article Detail
 11. They system will direct the user to the webpage where the full article is published if the user clicks on "Read Full Article" button from the full abstract page.
 12. The system shall auto-annotate the searched words, their synonyms and all related medical words from the retrieved abstracts and the retrieved full abstracts.
 
