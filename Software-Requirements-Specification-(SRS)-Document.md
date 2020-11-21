@@ -56,7 +56,7 @@ This chapter describes the functional requirements of the application. First, we
 3.1.2. The system shall make daily updates for new articles.
 
 ### 3.2. Search Usage
-3.2.1. The system shall provide a search field.
+##### 3.2.1. The system shall provide a search field. #####
 3.2.2. User shall be able to input data on the search field.
 3.2.3. User shall be able to input multiple words in the search field.
 3.2.4. User shall be able to search for articles based on the data s/he inputs.
