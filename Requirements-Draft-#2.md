@@ -68,6 +68,8 @@ This chapter describes the functional requirements of the application. First, we
 
 # 5. Non-functional Requirements
 
+1. Application should be available online for an ordinary web browser with a well-designed user interface.
+1. Main programming language shall be Python, external libraries shall be used for API search and frontend design.
 1. System shall be available via Docker infrastructure.
 1. System shall be able to handle errors.
-1. System shall have unit tests.
+1. System shall have unit tests to provide software quality.
