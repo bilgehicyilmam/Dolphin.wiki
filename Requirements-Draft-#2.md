@@ -21,11 +21,11 @@ The system targets a medical domain, in particular Covid 19. The articles are ab
 | __#__  | __Description__ | 
 |-----------------|---------------|
 |  **Area** |  **Data Analysis (Text Analysis)** |  
-|  **Description** |  Since the amount of data is huge in the biomedical field, it is possible to derive meaningful information with proper data analysis. Efficient analysis and interpretation of complex data can improve public health. With the purpose of revolutionizing the medical treatments for Covid 19, the system focuses on giving insight into the disease. |  
-|  **Domain** |  Medicine |  
+|  Description |  Since the amount of data is huge in the biomedical field, it is possible to derive meaningful information with proper data analysis. Efficient analysis and interpretation of complex data can improve public health. With the purpose of revolutionizing the medical treatments for Covid 19, the system focuses on giving insight into the disease. |  
+|  Domain |  Medicine |  
 |  **Area** |  **Search Data** |  
-|  **Description** |  To support research during the Covid 19 outbreak, we aim to provide the latest scientific articles about the field. Researchers can find any Covid 19 related publications by typing queries into the search field. The system targets to enhance productivity for the biomedical field by systematically delivering critical information. |  
-|  **Domain** |  Medicine |  
+|  Description |  To support research during the Covid 19 outbreak, we aim to provide the latest scientific articles about the field. Researchers can find any Covid 19 related publications by typing queries into the search field. The system targets to enhance productivity for the biomedical field by systematically delivering critical information. |  
+|  Domain |  Medicine |  
 
 
 
