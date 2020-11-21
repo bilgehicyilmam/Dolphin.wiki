@@ -1,6 +1,6 @@
 # 4. Functional Requirements
 
-This chapter describes the functional requirements of the application. 
+This chapter describes the functional requirements of the application. First, we describe the content of the data. Then, the search functionalities of the application. Next, the result requirements.
 
 ## 4.1. Database Content
 1. The system shall provide only Covid-19 articles.
