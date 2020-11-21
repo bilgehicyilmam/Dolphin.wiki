@@ -1,8 +1,28 @@
-# 2.Target
+# Software Requirements Specification (SRS) Document
+
+## Executive Summary
+Group Dolphin is a project group formed by the instructor Suzan Uskudarli for the course SWE 574 Software Engineering as a Team. Its members are, also the students of the course; Bilge Hicyilmam, Hasan Gokce and Kerem Mert Aksoy. The aim of the group, as a project, is to successfully extract information from scientific documents in Medical Domain and process these documents to identify domain specific concepts such as those that relate to anatomy, disease, and patients.
+This SRS document is a product of decisions taken throughout the meetings which are both held internally with the team members and externally between our customer – Suzan Uskudarli and the GD (Group Dolphin) team. These meetings are held between 26th of Oct 2020 up to this date; 21st of Nov 2020 and they will continue being held until 1st of Feb 2021. There were 12 internal and 4 external meetings are completed up to this point. 
+GD SRS Document contains functional and nonfunctional requirements which will be used by the GD team for the design and development processes of the SWE574 project.
+
+## 1.	Introduction
+### 1.1	Objectives and scope
+
+The objective of the document is to describe requirements for GD and the goal of the Software Requirements Specification document is to help GD team throughout the Software Design Process. GD, as a team, aims to follow up agile methodology and considers implementation with development sprints thus this document is always open to be subjected for a change which also labels it as a live document. 
+
+The final product aims to extract information from documents on Pub-Med about the domain requested as Covid-19 and to aggregate and search information from various perspectives. It will automatically annotate the requested content with predefined terms and the annotations will relate the content of articles to ontological concepts. Hence as a vantage point this document describes information about potential users, domains, user studies, user stories, functional and non-functional requirements and planned to be updated with the UML class diagrams and use case models during the project timeline. It can be considered as an SRS document with full functional details and its user scenarios can be used to start first development sprints.
+
+### 1.2	Intended Audience and Usage Guidelines
+
+This SRS document is intended for GD team members for future design and development purposes and for reporting purposes to the customer – Suzan Uskudarli to control the process in the right way possible. 
+
+
+
+## 2.Target
 
 This chapter includes the target audience and the application domains of the system.
 
-## 2.1 Users
+### 2.1 Users
 
 The users of the system can be grouped into 2 categories: end-user and developer.
 
@@ -14,7 +34,7 @@ The users of the system can be grouped into 2 categories: end-user and developer
 
 **Description:** Developers provide applications, necessary updates by receiving feedback from the end-users. They are responsible for adding new articles to the system periodically.
 
-## 2.2. System Areas and Domains
+### 2.2. System Areas and Domains
 
 The system targets a medical domain, in particular Covid 19. The articles are about domain-specific concepts such as those that relate to anatomy, disease, and patients. 
 
@@ -29,15 +49,15 @@ The system targets a medical domain, in particular Covid 19. The articles are ab
 
 
 
-# 4. Functional Requirements
+## 3. Functional Requirements
 
 This chapter describes the functional requirements of the application. First, we describe the content of the data. Then, the search functionalities of the application. Next, the presentation way of the results.
 
-## 4.1. Database Content
+### 3.1. Database Content
 1. The system shall provide only Covid-19 articles.
 1. The system shall make daily updates for new articles.
 
-## 4.2. Search Usage
+### 3.2. Search Usage
 1. The system shall provide a search field.
 1. User shall be able to input data on the search field.
 1. User shall be able to input multiple words in the search field.
@@ -49,7 +69,7 @@ This chapter describes the functional requirements of the application. First, we
 1. User shall be able to delete the desired dimensions.
 1. User shall be able to activate or deactivate a dimension.
 
-## 4.3. Article List
+### 3.3. Article List
 1. The system shall be able to retrieve abstracts, author lists, and titles related to the searched input from the user.
 1. The system shall be able to retrieve abstracts related to the user search.
 1. The system shall retrieve abstracts related to all desired dimensions.
@@ -57,16 +77,16 @@ This chapter describes the functional requirements of the application. First, we
 1. The system shall link the DOI info as the "Read Full Article" link for the user.
 1. User shall be able to access to the full article via the "Read Full Article" link from the full abstract page.
 
-## 4.4. Article Detail
+### 3.4. Article Detail
 1. The system will direct the user to the webpage where the full article is published if the user clicks on the "Read Full Article" button from the full abstract page.
 1. The system shall auto-annotate the searched words, their synonyms, and all related medical words.
-## 4.5. Presenting Results
+### 3.5. Presenting Results
 1. User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
 1. The system shall be able to provide a graphical visualization of the articles based on their publication date.
 1. User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
 1. The system shall be able to list 10 abstracts per page and depict the number of all found abstracts at the top and bottom of each page.
 
-# 5. Non-functional Requirements
+## 4. Non-functional Requirements
 
 1. Application should be available online for an ordinary web browser with a well-designed user interface.
 1. Main programming language shall be Python, external libraries shall be used for API search and frontend design.
