@@ -29,6 +29,7 @@
 [5. Graph Neural Network](https://github.com/HBilge/Dolphin/wiki/Graph-Neural-Network-Educational-Material)
 
 ### :memo: Meeting Notes
+* [Meeting #12](https://github.com/HBilge/Dolphin/wiki/Meeting-%2312)
 * [Meeting #11](https://github.com/HBilge/Dolphin/wiki/Meeting-%2311)
 * [Meeting #10](https://github.com/HBilge/Dolphin/wiki/Meeting-%2310)
 * [Meeting #9](https://github.com/HBilge/Dolphin/wiki/Meeting-%239)
