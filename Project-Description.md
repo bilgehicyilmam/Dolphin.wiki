@@ -6,9 +6,9 @@ Scientific documents embody knowledge across time, disciplines, and regions. Aut
 to the same concepts with alternative terminology and have different styles of writing. It is
 important to be able to extract information from repositories of documents to aggregate and
 search information from various perspectives. This project concerns extracting information from
-scientific documents in Medical Domain. These documents will be processed to identify domainspecific concepts such as those that relate to anatomy, disease, and patients.
-a paper has been considered as a sample[2]. Here one can see significant terms such as amygdala (and,
-importantly with the qualifier "leff" amygdala), neurons, orbitofrontal cortex, parahippocampal
+scientific documents in Medical Domain. These documents will be processed to identify domain specific concepts such as those that relate to anatomy, disease, and patients.
+A paper has been considered as a sample[2]. Here one can see significant terms such as amygdala (and,
+importantly with the qualifier "left" amygdala), neurons, orbitofrontal cortex, parahippocampal
 cortex, entorhinal cortex, hippocampus, animal, human, neurosurgical patients,
 These terms will be automatically annotated by associating them with predefined terms in
 ontologies.
