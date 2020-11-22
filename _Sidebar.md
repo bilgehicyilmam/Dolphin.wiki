@@ -29,6 +29,7 @@
 [5. Graph Neural Network](https://github.com/HBilge/Dolphin/wiki/Graph-Neural-Network-Educational-Material)
 
 ### :memo: Meeting Notes
+* [Meeting #13](https://github.com/HBilge/Dolphin/wiki/Meeting-%2313)
 * [Meeting #12](https://github.com/HBilge/Dolphin/wiki/Meeting-%2312)
 * [Meeting #11](https://github.com/HBilge/Dolphin/wiki/Meeting-%2311)
 * [Meeting #10](https://github.com/HBilge/Dolphin/wiki/Meeting-%2310)
@@ -46,6 +47,7 @@
 
 ### :muscle: Weekly Effort
 
+* [Week #4](https://github.com/HBilge/Dolphin/wiki/Week-%234)
 * [Week #3](https://github.com/HBilge/Dolphin/wiki/Week-%233)
 * [Week #2](https://github.com/HBilge/Dolphin/wiki/Week-%232)
 * [Week #1](https://github.com/HBilge/Dolphin/wiki/Week-%231)
