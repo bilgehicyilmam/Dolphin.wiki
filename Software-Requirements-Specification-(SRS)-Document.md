@@ -49,7 +49,7 @@ The system targets a medical domain, in particular Covid 19. The articles are ab
 
 ## 3. Functional Requirements
 
-This chapter describes the functional requirements of the application. First, we describe the content of the data. Then, the search functionalities of the application. Next, the presentation way of the results.
+This chapter describes the functional requirements of the application. First, we described the content of the data. Next, we described the search functionalities of the application and finally, the presentation way of the results.
 
 ### 3.1. System Requirements
 
@@ -328,7 +328,7 @@ The main purpose of this document is to define requirements for Group Dolphin. S
 
 **Designers:** Group Dolhin
 
-**Medical Domain:** Constrained interest/work area of medicine subjects
+**Domain:** Constrained interest/work area of a subject
 
 **Document:** Scientific abstract and article
 
@@ -360,3 +360,26 @@ The main purpose of this document is to define requirements for Group Dolphin. S
 
 **Application:** A software program that runs on your computer
 
+**Target Audience:** A particular group at which a product is aimed
+
+**Annotation:** A note by way of explanation or comment added to a text or diagram
+
+**UML:** Unified Modelling Language
+
+**PubMed:** A free search engine accessing primarily the MEDLINE database of references and abstracts on life sciences and biomedical topics
+
+**Entrez:** NCBI’s (National Center for Biotechnology Information) primary text search and retrieval system that integrates the PubMed database of biomedical literature with 38 other literature and molecular databases including DNA and protein sequence, structure, gene, genome, genetic variation and gene expression
+
+**UMLS:** Unified Medical Language System
+
+**Medical treatment:**  The management and care of a patient to combat disease or disorder
+
+**Data Analysis:** A process of inspecting, cleansing, transforming and modeling data with the goal of discovering useful information, informing conclusions and supporting decision-making
+
+**Data:** The quantities, characters, or symbols on which operations are performed by a computer, which may be stored and transmitted in the form of electrical signals and recorded on magnetic, optical, or mechanical recording media
+
+**System Requirements:** A statement that identifies the functionality that is needed by a system in order to satisfy the customer's requirements
+
+**User Requirements:** A document usually used in software engineering that specifies what the user expects the software to be able to do
+
+**Covid-19:** A disease caused by a new strain of coronavirus. 'CO' stands for corona, 'VI' for virus, and 'D' for disease. Formerly, this disease was referred to as '2019 novel coronavirus' or '2019-nCoV.'
