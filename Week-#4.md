@@ -24,9 +24,9 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration: 
-* #27 Create SRS v1: 9 hours
-* Executive summary, project aims, conclusions, user cases: 3 hours
+##### Total Duration: 11 hours
+* #27 Create SRS v1: 4 hours
+* Executive summary, project aims, conclusions, user cases: 4 hours
 * Worked on fetching articles from Pubmed using Biopython: 3 hours
 
 
