@@ -17,7 +17,9 @@
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration: 
+##### Total Duration: 15 hours 48 min
+* #27 Create SRS v1 06:50:00
+* #28 Fetch and save data from Pubmed 08:58:19
 
 
 
