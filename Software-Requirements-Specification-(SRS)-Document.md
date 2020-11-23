@@ -316,3 +316,19 @@ Mockups can be reached from this [link](https://xd.adobe.com/view/59b2b062-214f-
 
 The main purpose of this document is to define requirements for Group Dolphin. Since the SRS document is labeled as live document, these specified requirements are subject to change within the project life cycle. This document will also be a source both in the Design and Development processes of Group Dolphin. 
 
+## 7. Appendix : Glossary
+
+**GD:** Group Dolhin
+**Customer:** Dr. Suzan Uskudarli
+**SRS:** Sofrware Requirements Specification
+**Developers:** Group Dolphin
+**Designers:** Group Dolhin
+**Medical Domain:** Constrained interest/work area of medicine subjects
+**Document:** Scientific abstract and article
+**Anatomy:** The branch of biology concerned with the study of the structure of organisms and their parts
+**Disease:** A particular abnormal condition that negatively affects the structure or function of all or part of an organism
+**Patient:** A person receiving or registered to receive medical treatment
+**Internal Meeting:** Meeting within GD
+**External Metting:** Meeting with the customer Dr Suzan Uskudarli
+**Functional requirement:** A function of a system or its component, where a function is described as a specification of behavior between outputs and inputs
+**Nonfunctional requirement:** A requirement that specifies criteria that can be used to judge the operation of a system, rather than specific behaviors. They are contrasted with functional requirements that define specific behavior or functions.
