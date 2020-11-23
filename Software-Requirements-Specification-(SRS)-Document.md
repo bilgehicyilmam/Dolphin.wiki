@@ -350,3 +350,10 @@ The main purpose of this document is to define requirements for Group Dolphin. S
 
 **Development:** The process of conceiving, specifying, designing, programming, documenting, testing, and bug fixing involved in creating and maintaining applications, frameworks, or other software components 
 
+**Agile Methodology:**  A type of project management process, mainly used for software development, where demands and solutions evolve through the collaborative effort of self-organizing and cross-functional teams and their customers
+
+**Implementation:** The process of putting a decision or plan into effect; execution
+
+**Development Sprint:**  A set period of time during which specific work has to be completed and made ready for review
+
+**End-user:** A person who ultimately uses or is intended to ultimately use a product
