@@ -5,14 +5,15 @@
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
-| User Scenarios |  Creating three user scenarios | Completed  |  
-| Requirement Elicitation Draft |  Functional Requirements Elicitation | Completed    |   
-| Mockups |  Drawing mockups for user scenarios  | Completed   |  
+| Documentation |  SRS Document | Completed  |  
+| Fetching Data |  Fetching and saving data from Pubmed | Completed    |   
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 
-
+##### Total Duration: 8 hours
+* Completed target audience, application areas and domains individually. 
+*  Completed SRS document together with the team.
+*  Worked on fetching articles from Pubmed using Biopython.
 
 
 <u>**Hasan Gökçe**</u>
@@ -27,4 +28,4 @@
 
 ### Team Effort
 
-We completed the user scenarios, mockups and requirements (a draft) as a team together.
+We completed SRS document together as a team.
