@@ -319,16 +319,34 @@ The main purpose of this document is to define requirements for Group Dolphin. S
 ## 7. Appendix : Glossary
 
 **GD:** Group Dolhin
+
 **Customer:** Dr. Suzan Uskudarli
+
 **SRS:** Sofrware Requirements Specification
+
 **Developers:** Group Dolphin
+
 **Designers:** Group Dolhin
+
 **Medical Domain:** Constrained interest/work area of medicine subjects
+
 **Document:** Scientific abstract and article
+
 **Anatomy:** The branch of biology concerned with the study of the structure of organisms and their parts
+
 **Disease:** A particular abnormal condition that negatively affects the structure or function of all or part of an organism
+
 **Patient:** A person receiving or registered to receive medical treatment
+
 **Internal Meeting:** Meeting within GD
+
 **External Metting:** Meeting with the customer Dr Suzan Uskudarli
+
 **Functional requirement:** A function of a system or its component, where a function is described as a specification of behavior between outputs and inputs
+
 **Nonfunctional requirement:** A requirement that specifies criteria that can be used to judge the operation of a system, rather than specific behaviors. They are contrasted with functional requirements that define specific behavior or functions.
+
+**Design:** The process by which an agent creates a specification of a software artifact intended to accomplish goals, using a set of primitive components and subject to constraints
+
+**Development:** The process of conceiving, specifying, designing, programming, documenting, testing, and bug fixing involved in creating and maintaining applications, frameworks, or other software components 
+
