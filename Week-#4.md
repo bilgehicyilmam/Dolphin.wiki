@@ -25,7 +25,9 @@
 
 <u>**Kerem Mert Aksoy**</u>
 ##### Total Duration: 
-
+* #27 Create SRS v1: 3 hours
+* : 3 hours
+* Worked on fetching articles from Pubmed using Biopython: 3 hours
 
 
 ### Team Effort
