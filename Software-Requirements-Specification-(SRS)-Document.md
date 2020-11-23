@@ -312,3 +312,7 @@ Mockups can be reached from this [link](https://xd.adobe.com/view/59b2b062-214f-
 ## Mockup #10
 ![Web 1920 – 10](https://user-images.githubusercontent.com/25805267/99901069-f9238980-2cc4-11eb-9c9b-1e131517fc5b.png)
 
+## 6. Conclusion
+
+The main purpose of this document is to define requirements for Group Dolphin. Since the SRS document is labeled as live document, these specified requirements are subject to change within the project life cycle. This document will also be a source both in the Design and Development processes of Group Dolphin. 
+
