@@ -357,3 +357,6 @@ The main purpose of this document is to define requirements for Group Dolphin. S
 **Development Sprint:**  A set period of time during which specific work has to be completed and made ready for review
 
 **End-user:** A person who ultimately uses or is intended to ultimately use a product
+
+**Application:** A software program that runs on your computer
+
