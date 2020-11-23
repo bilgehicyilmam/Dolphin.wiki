@@ -10,7 +10,7 @@
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 8 hours
+##### Total Duration: 10 hours
 * Completed target audience, application areas and domains individually. 
 *  Completed SRS document together with the team.
 *  Worked on fetching articles from Pubmed using Biopython.
