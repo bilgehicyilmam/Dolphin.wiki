@@ -12,7 +12,7 @@
 
 [3. User Scenarios & Mockups](https://github.com/HBilge/Dolphin/wiki/User-Scenarios-&-Mockups)
 
-[4. Design Diagrams]
+[4. Design Diagrams]()
 > [4.1. Use Case Diagram](https://github.com/HBilge/Dolphin/wiki/Use-Case-Diagram)
 
 ### :earth_asia: Research
