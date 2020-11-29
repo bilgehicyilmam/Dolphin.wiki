@@ -15,6 +15,8 @@
 [4. Design Diagrams]()
 > [4.1. Use Case Diagram](https://github.com/HBilge/Dolphin/wiki/Use-Case-Diagram)
 
+> [4.2. Class Diagram](https://github.com/HBilge/Dolphin/wiki/Class-Diagram)
+
 ### :earth_asia: Research
 
 [1. GIT as a Version Control System](https://github.com/HBilge/Group1/wiki/Git-as-a-Version-Control-System)
