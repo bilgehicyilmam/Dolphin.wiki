@@ -8,7 +8,6 @@
 
 > [2.3. Requirements Draft #2](https://github.com/HBilge/Dolphin/wiki/Requirements-Draft-%232)
 
-> 
 
 [3. User Scenarios & Mockups](https://github.com/HBilge/Dolphin/wiki/User-Scenarios-&-Mockups)
 
@@ -16,6 +15,8 @@
 > [4.1. Use Case Diagram](https://github.com/HBilge/Dolphin/wiki/Use-Case-Diagram)
 
 > [4.2. Class Diagram](https://github.com/HBilge/Dolphin/wiki/Class-Diagram)
+
+> [4.3. Sequence Diagram](https://github.com/HBilge/Dolphin/wiki/Sequence-Diagram)
 
 ### :earth_asia: Research
 
