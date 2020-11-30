@@ -61,11 +61,11 @@ This chapter describes the functional requirements of the application. First, we
 
 #### 3.1.2 Search
 
-**3.1.2.1** The system shall provide a search field.
+**3.1.2.1.** 
 
-**3.1.2.2** The system shall process data from the search field.
+**3.1.2.2.** The system shall process data from the search field.
 
-**3.1.2.3.** The system shall accept multiple words from the search field.
+**3.1.2.3.** 
 
 **3.1.2.4.** The system shall be able to fetch and display articles based on the user's inputs.
 
