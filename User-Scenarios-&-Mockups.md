@@ -122,4 +122,9 @@ Mockups can be reached from this [link](https://xd.adobe.com/view/59b2b062-214f-
 ![Web 1920 – 9](https://user-images.githubusercontent.com/25805267/99901066-f6c12f80-2cc4-11eb-8f1c-00d4418c0996.png)
 ## Mockup #10
 ![Web 1920 – 10](https://user-images.githubusercontent.com/25805267/99901069-f9238980-2cc4-11eb-9c9b-1e131517fc5b.png)
+## Mockup #11
+![Web 1920 – 10](https://user-images.githubusercontent.com/25805267/100637091-84df8a80-3343-11eb-9c1e-3876fec821ae.png)
+## Mockup #12
+![Web 1920 – 9](https://user-images.githubusercontent.com/25805267/100637096-8610b780-3343-11eb-87b0-39d1c4ff4d96.png)
+
 
