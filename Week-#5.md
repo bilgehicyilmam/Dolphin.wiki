@@ -16,8 +16,8 @@
 
 <u>**Hasan Gökçe**</u>
 ##### Total Duration: 
-#33 Create Class Diagram 10:00:00
-#34 Create Sequence Diagram 05:30:00
+* #33 Create Class Diagram 10:00:00
+* #34 Create Sequence Diagram 05:30:00
 
 
 
