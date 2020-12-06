@@ -10,20 +10,22 @@
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 
-
+##### Total Duration: 15 h 30 min
+* #33 Create Class Diagram 10:00:00
+* #34 Create Sequence Diagram 05:30:00
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration: 
+##### Total Duration: 15 h 30 min
 * #33 Create Class Diagram 10:00:00
 * #34 Create Sequence Diagram 05:30:00
 
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration: 
-
+##### Total Duration: 15 h 30 min
+* #33 Create Class Diagram 10:00:00
+* #34 Create Sequence Diagram 05:30:00
 
 
 
