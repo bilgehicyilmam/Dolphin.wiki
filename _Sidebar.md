@@ -38,6 +38,8 @@
 
 
 ### :memo: Meeting Notes
+
+* [Meeting #14](https://github.com/HBilge/Dolphin/wiki/Meeting-%2314)
 * [Meeting #13](https://github.com/HBilge/Dolphin/wiki/Meeting-%2313)
 * [Meeting #12](https://github.com/HBilge/Dolphin/wiki/Meeting-%2312)
 * [Meeting #11](https://github.com/HBilge/Dolphin/wiki/Meeting-%2311)
@@ -56,6 +58,7 @@
 
 ### :muscle: Weekly Effort
 
+* [Week #5](https://github.com/HBilge/Dolphin/wiki/Week-%235)
 * [Week #4](https://github.com/HBilge/Dolphin/wiki/Week-%234)
 * [Week #3](https://github.com/HBilge/Dolphin/wiki/Week-%233)
 * [Week #2](https://github.com/HBilge/Dolphin/wiki/Week-%232)
