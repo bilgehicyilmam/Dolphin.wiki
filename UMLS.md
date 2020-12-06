@@ -1,17 +1,28 @@
-# 77864 PMID: 33246302 
+# 77813 PMID: 33245278 
 
- Predictors of laboratory-positive COVID-19 in children and teenagers. 
+ The paradoxical effect of IL-6 and implications for the use of Tocilizumab in Covid-19 patients. 
 
- The aim of the study was to identify factors predicting laboratory-positive coronavirus disease 2019 (COVID-19) in pediatric patients with acute respiratory symptoms. We conducted a cross-sectional analysis of a prospective cohort study. Data from 1849 individuals were analyzed. COVID-19 was confirmed (reverse transcription-quantitative polymerase chain reaction) in 15.9% of patients, and factors predicting a positive test result were evaluated through prevalence odds ratios and 95% confidence intervals. Increasing age, personal history of obesity, and household contact with a case were found to be associated, in the multiple regression model, with increased odds of a positive test result. Young patients residing in areas with higher population sizes, as well as those with severe respiratory symptoms, were less likely to be laboratory confirmed. Early identification and isolation of children and teenagers with suggestive symptoms of COVID-19 is important to limit viral spread. We identified several factors predicting the laboratory test result. Our findings are relevant from a public health policy perspective, particularly after the restart of in-person academic activities. 
+ In the context of the current SARS-CoV-2 pandemic, patients affected by chronic obstructive pulmonary disease (COPD) should be more vulnerable to Covid-19, whereas they seem to be protected against severe Covid-19. That paradox has important practical implications for the use of the drug Tocilizumab in Covid-19. Interleukin-6 (IL-6) orchestrates the so-called cytokine storm leading to the Acute Respiratory Distress Syndrome (ARDS), the life-threatening condition that is responsible for Covid-19 deaths. However, IL-6 has a paradoxical effect in many viral infections. For pathogens such as HIV and Hepatitis B for example, high elevations show a toxic effect and are associated with higher mortality (e.g. they promote progression to AIDS in HIV patients), whereas mild elevations show a protective effect. IL-6 can be therefore considered as being both a pro-inflammatory and an anti-inflammatory cytokine. Several studies have shown that severe COPD is associated with extremely-high levels of IL-6, whereas mild COPD is associated with mild elevations of IL-6. It is plausible that the chronic, mildly-elevated concentrations of IL-6 found in mild COPD patients is protective against the deterioration of Covid-19, as it is the case for other viral diseases. That may explain why COPD is surprisingly an uncommon comorbidity in Covid-19 intensive care units. This may have an important practical implication for the treatment of Covid-19 patients: our hypothesis is that Tocilizumab must be used exclusively in patients with an ongoing cytokine storm. Otherwise, an early use of Tocilizumab can be harmful, especially in patients affected by COPD or other conditions with mildly-elevated IL-6. 
 
-# 77863 PMID: 33246298 
 
- Black-white disparities during an epidemic: Life expectancy and lifespan disparity in the US, 1980-2000. 
+```
 
- Covid-19 has demonstrated again that epidemics can affect minorities more than the population in general. We consider one of the last major epidemics in the United States: HIV/AIDS from ca. 1980-2000. We calculate life expectancy and lifespan disparity (a measure of variance in age at death) for thirty US states, finding noticeable differences both between states and between the black and white communities. Lifespan disparity allows us to examine distributional effects, and, using decomposition methods, we find that for six states lifespan disparity for blacks increased between 1980 and 1990, while life expectancy increased less than for whites. We find that we can attribute most of this to the impact of HIV/AIDS. 
+    <!-- http://purl.obolibrary.org/obo/HP_0012115 -->
 
-# 77862 PMID: 33246296 
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HP_0012115">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HP_0012649"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HP_0410042"/>
+        <obo:IAO_0000115 rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inflammation of the liver.</obo:IAO_0000115>
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/hp.owl"/>
+        <oboInOwl:created_by rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hecht</oboInOwl:created_by>
+        <oboInOwl:creation_date rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2012-09-16T05:03:29Z</oboInOwl:creation_date>
+        <oboInOwl:hasDbXref rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MSH:D006505</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNOMEDCT_US:128241005</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UMLS:C0019158</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liver inflammation</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace rdf:datatype="http://www.w3.org/2001/XMLSchema#string">human_phenotype</oboInOwl:hasOBONamespace>
+        <oboInOwl:id rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HP:0012115</oboInOwl:id>
+        <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hepatitis</rdfs:label>
+    </owl:Class>
+```
 
- Smoking and COVID-19: What we know so far. 
-
- The ongoing COVID-19 pandemic has placed a spotlight on infectious diseases and their associations with host factors and underlying conditions. New data on the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) virus are entering the public domain at a rapid rate such that their distillation often lags behind. To minimise weak associations becoming perceived as established paradigms, it is imperative that methodologies and outputs from different studies are appropriately critiqued and compared. In this review, we examine recent data on a potential relationship between smoking and COVID-19. While the causal role of smoking has been firmly demonstrated in regard to lung cancer and chronic obstructive pulmonary disease, such associations have the benefit of decades' worth of multi-centre epidemiological and mechanistic data. From our analysis of the available studies to date, it appears that a relationship is emerging in regard to patients with a smoking history having a higher likelihood of developing more severe symptoms of COVID-19 disease than non-smokers. Data on whether COVID-19 has a greater incidence in smokers than non-smokers is thus far, contradictory and inconclusive. There is therefore a need for some caution to be exercised until further research has been conducted in a wider range of geographical settings with sufficient numbers of patients that have been carefully phenotyped in respect of smoking status and adequate statistical control for confounding factors. 
