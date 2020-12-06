@@ -1,4 +1,5 @@
-# 77813 PMID: 33245278 
+# An example article
+## 77813 PMID: 33245278 
 
  The paradoxical effect of IL-6 and implications for the use of Tocilizumab in Covid-19 patients. 
 
@@ -6,6 +7,7 @@
 
 Term: `Hepatitis`
 
+# Medical Terms
 
 ```
 
