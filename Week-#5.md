@@ -5,8 +5,8 @@
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
-| Documentation |  SRS Document | Completed  |  
-| Fetching Data |  Fetching and saving data from Pubmed | Completed    |   
+| Design|  #33 Create Class Diagram|  Completed  |  
+| Design |  #34 Create Sequence Diagram | Completed    |   
 
 <u>**Bilge Hiçyılmam**</u>
 
@@ -26,9 +26,3 @@
 ##### Total Duration: 15 h 30 min
 * #33 Create Class Diagram 10:00:00
 * #34 Create Sequence Diagram 05:30:00
-
-
-
-### Team Effort
-
-We completed ... together as a team.
