@@ -7,6 +7,7 @@
 
 Bioontology.org COVID 19 Links:
 
+https://bioportal.bioontology.org/ontologies/COVID-19
 
 
 Term: `Hepatitis`
@@ -68,4 +69,4 @@ Term: `Acute Respiratory Distress Syndrome`
     </owl:Class>
 ```
 
-<oboInOwl2:hasExactSynonym>acute respiratory distress syndrome</oboInOwl2:hasExactSynonym>
+XML: `<oboInOwl2:hasExactSynonym>acute respiratory distress syndrome</oboInOwl2:hasExactSynonym>`
