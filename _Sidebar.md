@@ -34,6 +34,9 @@
 
 [5. Graph Neural Network](https://github.com/HBilge/Dolphin/wiki/Graph-Neural-Network-Educational-Material)
 
+[6. UMLS ](https://github.com/HBilge/Dolphin/wiki/UMLS)
+
+
 ### :memo: Meeting Notes
 * [Meeting #13](https://github.com/HBilge/Dolphin/wiki/Meeting-%2313)
 * [Meeting #12](https://github.com/HBilge/Dolphin/wiki/Meeting-%2312)
