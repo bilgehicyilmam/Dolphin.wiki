@@ -1,24 +1,27 @@
 # Meeting Notes
 
-### Date: December 6, 2020 - Google Meet
-### Time: 11:00 - 18:00
-**Name of the minute officer:** ...
+### Date: November 28, 2020 - Google Meet
+### Time: 11:00 - 23:00
+**Name of the minute officer:** Kerem Mert Aksoy
 
 **Discussion**
 
-1. Pubmed class structure
-2. Ways for storing articles
-3. Which type of database will be selected? SQLite, MySQL or PostgreSQL
+1. Use Case, Class and Sequence Diagrams.
+2. Requirements elicitation.
+3. Work on mockups.
 
 **Decision**
 
-1. We have worked on "fetching data" together as a team before working individually.
+1. Finalize Use Case, Class and Sequence Diagrams together as a team.
+2. Requirements should be updated.
+4. Mockups should be finalized
 
 | __#__ | __Decision__  | __Responsible__      |__Deadline__   |
 |----------|-----------------|---------------|---------------|
-|1.        | "Glossary" will be completed| ... | Nov 22, 2020|
-
+|1.        | Finalize Use Case, Class and Sequence Diagrams together as a team| Together | Nov 30, 2020|
+|2.        | Requirements should be updated| Together | Nov 30, 2020|
+|2.        | Mockups should be finalized| Together | Nov 30, 2020|
 
 **Participants:** Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe
 
-**Next Meeting:** December XX, 2020 - 19:00 - Lecture meeting via Hangout
+**Next Meeting:** December 6, 2020 - 14:00 -Meeting via Hangout
