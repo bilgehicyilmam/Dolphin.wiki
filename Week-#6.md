@@ -5,13 +5,19 @@
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
-| ... | ... | Completed  |  
-| ... |  ... | Completed    |   
+| Coding | Django Initialization | Completed  |  
+| Coding |  MongoDB Initialization | Completed    |  
+| Coding |  Ontology Searched and Worked on it | Completed    |   
+| Coding | Connection of MongoDB and Django | Completed    | 
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 
+##### Total Duration: 12 hours
 
+* I connected MongoDB with the Django project.
+* We worked on initializing the MongoDB database.
+* We worked on initiating the Django project together. 
+* We worked on annotating articles and searching ontologies.
 
 
 <u>**Hasan Gökçe**</u>
