@@ -21,6 +21,9 @@
 |1.        | Initiate MondoDB | Together | Dec 6, 2020|
 |2.        | Ontology from bio-ontology is downloaded and compared/fetched medical terms on ontology with previously installed Covid-19 articles| Together | Dec 6, 2020|
 |3.        | Initiate Django Project| Together | Dec 6, 2020|
+|4.        | Connection of MongoDB and Django | Bilge Hicyilmam | Dec 7, 2020|
+|5.        | Saving Articles into the Database | Bilge Hicyilmam | Dec 7, 2020|
+|6.        | Saving Ontologies into the Database | Hasan Gökçe | Dec 7, 2020|
 
 **Participants:** Bilge Hiçyılmam, Kerem Mert Aksoy, Hasan Gökçe
 
