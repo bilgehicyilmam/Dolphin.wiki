@@ -21,8 +21,10 @@
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration: 
-
+##### Total Duration: 11 h
+* #36 Create an ontology table on the database 02:30:00
+* #36 Ontology collection 06:30:00
+* swe574 - teamwork 02:00:00
 
 
 
