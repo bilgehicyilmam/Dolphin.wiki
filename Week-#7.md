@@ -20,7 +20,7 @@
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration: 11 hours
+##### Total Duration: 
 
 
 
