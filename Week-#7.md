@@ -1,0 +1,34 @@
+# Weekly Effort
+
+## Week 7
+### Date: December 7,2020 - December 14,2020
+
+| __Type Of Work__  | __Task__ | __Status__ | 
+|-----------------|---------------|---------------|
+| Implementation | Django&MongoDB Connection setup | Completed  |  
+| Implementation |  Saving articles into the database | Completed    |  
+| Implementation |  Creating article model | Completed    |   
+| Implementation | Data Analysis of Covid 19 articles | Completed    | 
+
+<u>**Bilge Hiçyılmam**</u>
+
+##### Total Duration: 5 full days
+
+* I connected the collection of MongoDB with the article model in Django.
+* I worked on data analysis of Covid 19 articles. I made a visualization for dates, countries, counts of the articles.
+* I saved articles into the database.
+
+
+<u>**Hasan Gökçe**</u>
+##### Total Duration: 11 hours
+
+
+
+<u>**Kerem Mert Aksoy**</u>
+##### Total Duration:
+
+
+
+
+### Team Effort
+We organized a project plan.
