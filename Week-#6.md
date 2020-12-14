@@ -35,3 +35,6 @@
 
 
 ### Team Effort
+* We worked on initializing the MongoDB database.
+* We worked on initiating the Django project together. 
+* We worked on annotating articles and searching ontologies.
