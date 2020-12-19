@@ -212,4 +212,13 @@ Also commands:
 * ```git merge origin/master```
 * ```git push origin your_branch_name```
 
+# Git Rebase
+
+There are two schools of thoughts for branches that take times to complete:
+- Some teams prefer to use `git pull` (`pull `= `fetch `+ `merge `on master) command before merging. 
+- This is a solution for branches that take a long time to complete. In doing so, we can work with the up-to-date master with our local branch:
+- Source: https://gist.github.com/blackfalcon/8428401
+
+![image](https://user-images.githubusercontent.com/25805267/102694483-6974ea80-4232-11eb-9e36-4dc23db2f400.png)
+
 
