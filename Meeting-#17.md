@@ -13,4 +13,4 @@
 * Action: Analyze project plan and set new deadlines for individuals
 * Due Date : 28/12/2020
 * Assignee : Team
-* Issue: -
+* Issue: #51
