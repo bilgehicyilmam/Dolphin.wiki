@@ -38,6 +38,7 @@
 
 [7. Django ](https://github.com/HBilge/Dolphin/wiki/Django)
 
+[8. Annotation Resources](https://github.com/HBilge/Dolphin/wiki/Annotation-Resouces)
 
 
 ### :memo: Meeting Notes
