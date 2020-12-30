@@ -7,6 +7,7 @@
 * Distribution of workloads and assigning deadlines
 * Progress on auto annotations
 * Dimensional Search Errors are fixed and discussed 
+* 
 
 ## Action Items
 
@@ -31,3 +32,8 @@
 * Due Date : 03/01/2021
 * Assignee : Hasan Gokce
 * Issue: [#50](https://github.com/HBilge/Dolphin/issues/50)
+### Action Item 5
+* Action: Unit test for dimensional search
+* Due Date : 03/01/2021
+* Assignee : Bilge Hicyilmam
+* Issue: [#61](https://github.com/HBilge/Dolphin/issues/61)
