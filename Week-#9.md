@@ -16,7 +16,7 @@
 
 <u>**Hasan Gökçe**</u>
 ##### Total Duration: 24 h 58 min
-* Implementation of auto annotations 24:58:00 ([#50](https://github.com/HBilge/Dolphin/issues/50))
+* [#50](https://github.com/HBilge/Dolphin/issues/50) Implementation of auto annotations 24:58:00 
 
 
 
