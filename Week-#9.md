@@ -26,5 +26,3 @@
 
 
 
-
-### Team Effort
