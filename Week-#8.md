@@ -28,7 +28,3 @@
 <u>**Kerem Mert Aksoy**</u>
 ##### Total Duration:
 
-
-
-
-### Team Effort
