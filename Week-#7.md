@@ -21,9 +21,9 @@
 <u>**Hasan Gökçe**</u>
 ##### Total Duration: 13 h 50 min
 
-* #36 Ontology collection 04:35:11
-* #42 Django version update 02:00:00
-* #45 Create Bioontology class 07:14:52
+* [#36](https://github.com/HBilge/Dolphin/issues/36) Ontology collection 04:35:11
+* [#42](https://github.com/HBilge/Dolphin/issues/42) Django version update 02:00:00
+* [#45](https://github.com/HBilge/Dolphin/issues/45) Create Bioontology class 07:14:52
 
 
 
