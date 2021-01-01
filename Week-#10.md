@@ -1,6 +1,5 @@
 # Weekly Effort
 
-## Week 10
 ### Date: December 28,2020 - January 4,2020
 
 | __Type Of Work__  | __Task__ | __Status__ | 
