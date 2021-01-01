@@ -7,7 +7,6 @@
 * Distribution of workloads and assigning deadlines
 * Progress on auto annotations
 * Dimensional Search Errors are fixed and discussed 
-* 
 
 ## Action Items
 
