@@ -1,6 +1,5 @@
 # Weekly Effort
 
-## Week 7
 ### Date: December 21,2020 - December 28,2020
 
 | __Type Of Work__  | __Task__ | __Status__ | 
