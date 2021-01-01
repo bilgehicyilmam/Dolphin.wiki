@@ -1,6 +1,5 @@
 # Weekly Effort
 
-## Week 8
 ### Date: December 14,2020 - December 21,2020
 
 | __Type Of Work__  | __Task__ | __Status__ | 
