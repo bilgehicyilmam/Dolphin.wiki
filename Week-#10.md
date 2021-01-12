@@ -16,8 +16,15 @@
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration: 6 h 30 min
-* [#69](https://github.com/HBilge/Dolphin/issues/69) Use IRI for @id 06:30:00
+##### Total Duration: 29 h 40 min
+* [#50](https://github.com/HBilge/Dolphin/issues/50) Implement auto annotations 17:10:00
+* [#52](https://github.com/HBilge/Dolphin/issues/52) Pycache files conflicts! 01:00:00
+* [#62](https://github.com/HBilge/Dolphin/issues/62) Create a new database for annotations 03:00:00
+* [#63](https://github.com/HBilge/Dolphin/issues/63) Do research on "W3C Web Annotation Data Model" selectors 02:20:00
+* [#64](https://github.com/HBilge/Dolphin/issues/64) More accurate auto annotations with regular expression 03:20:00
+* [#65](https://github.com/HBilge/Dolphin/issues/65) JSON-LD body 02:50:00
+
+
 
 
 <u>**Kerem Mert Aksoy**</u>
