@@ -65,6 +65,7 @@
 
 ### :muscle: Weekly Effort
 
+* [Week #11](https://github.com/HBilge/Dolphin/wiki/Week-%2311)
 * [Week #10](https://github.com/HBilge/Dolphin/wiki/Week-%2310)
 * [Week #9](https://github.com/HBilge/Dolphin/wiki/Week-%239)
 * [Week #8](https://github.com/HBilge/Dolphin/wiki/Week-%238)
