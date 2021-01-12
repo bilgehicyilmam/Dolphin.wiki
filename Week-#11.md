@@ -1,6 +1,6 @@
 # Weekly Effort
 
-### Date: December 28,2020 - January 4,2020
+### Date: January 4, 2020 - January 11, 2020
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
