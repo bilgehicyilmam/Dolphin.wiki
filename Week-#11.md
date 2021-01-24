@@ -4,13 +4,13 @@
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
-|  | |   |  
-
+| Implementation | Unit tests for dimensional search | Completed  |  
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 
+##### Total Duration: 10 hours
 
+* I have added unit tests for a dimensional search to the system.
 
 <u>**Hasan Gökçe**</u>
 ##### Total Duration: 6 h 30 min
