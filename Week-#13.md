@@ -4,7 +4,7 @@
 
 | __Type Of Work__  | __Task__ | __Status__ | 
 |-----------------|---------------|---------------|
-| Implementation | Fixing Summary Table | Completed  |  
+| Implementation | Unit tests for dimensional search | Completed  |  
 
 
 <u>**Bilge Hiçyılmam**</u>
