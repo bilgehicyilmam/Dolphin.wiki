@@ -13,6 +13,7 @@
 
 * I finished fixing the summary table after the dimensional search is done. 
 * I connected the summary table with articles with Django Session to be able to connect accurate total numbers with the correct articles.
+* I worked on Pycache files to remove the conflicts for Git.
 
 
 <u>**Hasan Gökçe**</u>
