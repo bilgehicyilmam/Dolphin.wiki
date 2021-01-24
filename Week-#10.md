@@ -9,10 +9,10 @@
 
 <u>**Bilge Hiçyılmam**</u>
 
-##### Total Duration: 
+##### Total Duration: 15 hours
 
 * I finished fixing the summary table after the dimensional search is done. 
-* I connected the summary table with articles with Django Session.
+* I connected the summary table with articles with Django Session to be able to connect accurate total numbers with the correct articles.
 
 
 <u>**Hasan Gökçe**</u>
