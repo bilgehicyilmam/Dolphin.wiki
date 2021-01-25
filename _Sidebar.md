@@ -42,6 +42,7 @@
 
 
 ### :memo: Meeting Notes
+* [Meeting #19](https://github.com/HBilge/Dolphin/wiki/Meeting-%2319)
 * [Meeting #18](https://github.com/HBilge/Dolphin/wiki/Meeting-%2318)
 * [Meeting #17](https://github.com/HBilge/Dolphin/wiki/Meeting-%2317)
 * [Meeting #16](https://github.com/HBilge/Dolphin/wiki/Meeting-%2316)
