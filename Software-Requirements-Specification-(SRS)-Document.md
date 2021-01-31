@@ -51,111 +51,74 @@ The system targets a medical domain, in particular Covid 19. The articles are ab
 
 This chapter describes the functional requirements of the application. First, we described the content of the data. Next, we described the search functionalities of the application and finally, the presentation way of the results.
 
-### 3.1. System Requirements
 
-#### 3.1.1 Database Content
 
-**3.1.1.1** The system shall provide only Covid-19 articles from PubMed and ontology data from Bioontology.
 
-**3.1.1.2** The system shall make automatic daily updates for new articles.
+#### 3.1 Search
 
-**3.1.1.3** The system shall provide annotations in a different database than articles and ontologies.
+**3.1.1.** The system shall take input data from the search field.
 
-#### 3.1.2 Search
+**3.1.2.** The system shall be able to fetch articles based on search terms by querying abstracts and titles.
 
-**3.1.2.1.** The system shall take input data from the search field.
+**3.1.3.** The system shall provide another search field for user to expand the search on the new dimensions.
 
-**3.1.2.2.** The system shall be able to fetch and display articles based on the user's inputs.
+**3.1.4.** The system shall be able to display created dimensions on the screen.
 
-**3.1.2.3.** The system shall provide another search field for user to expand the search on the new dimensions.
+**3.1.5.** The system shall provide delete option for the desired dimensions.
 
-**3.1.2.4.** The system shall be able to display created dimensions on the screen.
+**3.1.6.** The system shall provide adding multiple words with comma on dimensions and main query.
 
-**3.1.2.5.** The system shall provide delete option for the desired dimensions.
+**3.1.7.** The system shall be able to delete words on dimensions.
 
-**3.1.2.6.** The system shall provide adding multiple words with comma on dimensions and main query.
+**3.1.8.** The system shall provide a faceted search based on publication date, location.
 
-**3.1.2.7.** The system shall be able to delete words on dimensions.
+**3.1.9.** The system shall check for query term's synonyms and it's childrens from annotation and ontology database respectively and it shall retrieve articles based on the query term, its synonym and its child classes. 
 
-**3.1.2.8.** The system shall provide a faceted search based on publication date, location.
+**3.1.10** The system shall omit stop words like "and", "or", "but" from the searched terms while doing search but uppercase "AND", "OR", "BUT" words shall not be omitted considering abbreviations. 
 
-#### 3.1.3. Articles
+**3.1.11** The system shall make search based on search window size (between 0-4 words are permitted in between a query term with multiple words) and search term's order shall be taken into consideration. 
 
-**3.1.3.1** The system shall be able to retrieve abstracts, titles, keywords, DOI Link, publication date, conclusion, PubMed ID, Conclusions, Results, Journals, CopyRights related to the searched input from the user and display them on article detail page.
+**3.1.12** The system shall be able to query search terms with its word boundaries. (if searched for "bound"; "bound" shall be retrieved, not "rebound" )
 
-**3.1.3.2.** The system shall retrieve articles related to all desired dimensions.
+#### 3.2. Articles
 
-**3.1.3.3.** The system shall link the retrieved PubMed ID's to their full abstracts.
+**3.2.1** The system shall be able to retrieve abstracts, titles, keywords, DOI Link, publication date, conclusion, PubMed ID, Conclusions, Results, Journals, CopyRights related to the searched input from the user and display them on article detail page.
 
-**3.1.3.4.** The system shall direct the user to the webpage where the full article is published if the user clicks on the DOI Link from the full abstract page.
+**3.2.2.** The system shall retrieve articles related to all desired dimensions.
 
-**3.1.3.6.** The system shall be able to list 10 articles per page and depict the number of all found abstracts at the top of each page.
+**3.2.3.** The system shall link the retrieved PubMed ID's to their full abstracts.
 
-**3.1.3.7.** The system shall be able to list all the searched articles based on the clicked year from the graphical visualization.
+**3.2.4.** The system shall direct the user to the webpage where the full article is published if the user clicks on the DOI Link from the full abstract page.
 
-**3.1.3.8.** The system shall be able to list all the searched articles based on the location of affiliation countries of the authors from the graphical visualization.
+**3.2.6.** The system shall be able to list 10 articles per page and depict the number of all found abstracts at the top of each page.
 
-#### 3.1.4. Ontology and Annotation
+**3.2.7.** The system shall be able to list all the searched articles based on the clicked year from the graphical visualization.
 
-**3.1.4.1.** The system shall auto-annotate the medical terms, their synonyms, and all related medical words on article abstracts and titles.
+**3.2.8.** The system shall be able to list all the searched articles based on the location of affiliation countries of the authors from the graphical visualization.
 
-**3.1.4.2.** Medical ontology database shall be built by parsing a selected ontology (Covid-19 ontology from https://bioportal.bioontology.org/ontologies/COVID-19) and saved to the database.
+#### 3.3. Ontology and Annotation
 
-**3.1.4.3.** Ontology data shall be parsed into its Class, SubClassOf, Synonyms, Labels and Definitions and shall be saved on the database.
+**3.3.1.** The system shall auto-annotate the medical terms, their synonyms, and all related medical words on article abstracts and titles.
 
-**3.1.4.4.** Article abstracts shall be annotated by using the Ontology data.
+**3.3.2.** Medical ontology database shall be built by parsing a selected ontology (Covid-19 ontology from https://bioportal.bioontology.org/ontologies/COVID-19) and saved to the database.
 
-**3.1.4.5.** System shall auto-annotate new articles.
+**3.3.3.** Ontology data shall be parsed into its Class, SubClassOf, Synonyms, Labels and Definitions and shall be saved on the database.
 
-**3.1.4.6.** Annotated terms on the article's detail page shall be displayed as pop-up with its class and definition field.
+**3.3.4.** Article abstracts shall be annotated by using the Ontology data.
 
-#### 3.1.5. Visualization
+**3.3.5.** System shall auto-annotate new articles.
 
-**3.1.5.1.** The system shall be able to provide a graphical visualization of the articles based on their publication date.
+**3.3.6.** Annotated terms on the article's detail page shall be displayed as a pop-up with its class and definition field.
 
-**3.1.5.2.** The system shall be able to provide a link on the year info of the graphical visual
+**3.3.7.** Every single annotation item shall be retrieved as a seperate entity from the annotation server.
 
-### 3.2. User Requirements
+#### 3.4. Visualization
 
-#### 3.2.1 Search
+**3.4.1.** The system shall be able to provide a graphical visualization of the articles based on their publication date.
 
-**3.2.1.1** User shall be able to input data on the search field.
+**3.4.2.** The system shall be able to provide a link on the year info of the graphical visual
 
-**3.2.1.2** User shall be able to input multiple words in the search field.
 
-**3.2.1.3** User shall be able to search for articles based on the data s/he inputs.
-
-**3.2.1.4** User shall be able to create another search field to expand the search on the new dimension.
-
-**3.2.1.5** User shall be able to create multiple dimensions.
-
-**3.2.1.6** User shall be able to see created dimensions on the screen.
-
-**3.2.1.7** User shall be able to delete the desired dimensions.
-
-**3.2.1.8** User shall be able to add new words on dimensions.
-
-**3.2.1.9** User shall be able to delete new words on dimensions.
-
-**3.2.1.10** User shall be able to make a faceted search based on publication date, location, and the categories such as Anatomy, Case Report, Diagnosis, Disease, Forecasting, Patients, Prevention, Transmission, Treatment.
-
-#### 3.2.2. Article List
-
-**3.2.2.1.** User shall be able to view abstracts, author lists, and titles related to the searched input from the user.
-
-**3.2.2.2.** User shall be able to click on one of the desired titles that are retrieved and access to its full abstract.
-
-**3.2.2.3.** User shall be able to reach the full article by clicking on the link of the "Read Full Article" button.
-
-**3.2.2.6.** User shall be able to reach all the searched abstracts based on the clicked year from the graphical visualization.
-
-#### 3.2.3. Annotation
-
-**3.2.3.1.** The user shall be able to click on the annotated words, and view the annotation.
-
-#### 3.2.4. Visualization
-
-**3.2.4.1.** User shall be able to click on the year info of the graphical visual and retrieve all the searched abstracts related to that year.
 
 ## 4. Non-functional Requirements
 
@@ -171,7 +134,7 @@ This chapter describes the functional requirements of the application. First, we
 
 ### 4.2. Data Source
 
-**4.2.1.** System shall retrieve data from Entrez.
+**4.2.1.** System shall retrieve data from Entrez and Pubmed.
 
 **4.2.2.** System shall use UMLS for annotations.
 
@@ -181,13 +144,17 @@ This chapter describes the functional requirements of the application. First, we
 
 **4.3.2.** An average user shall be able to use all features of the application.
 
-### 4.4. Performance
+### 4.4. Environment
 
-**4.4.1.** A computation time shall be less than 10 seconds for the end-user.
+**4.4.1.** System shall be available via AWS and Heroku servers. 
 
-### 4.5. Environment
+#### 4.5 Database Content
 
-**4.5.1.** System shall be available via Docker infrastructure on Linux server.
+**4.5.1** The system shall provide only Covid-19 articles from PubMed and ontology data from Bioontology.
+
+**4.5.2** The system shall make automatic daily updates for new articles.
+
+**4.5.3** The system shall provide annotations in a different database than articles and ontologies.
 
 ### 4.6. Standards
 
