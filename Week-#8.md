@@ -25,5 +25,7 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 8 hours
+* Investigation on Pagination issue continued 06:00:00
+* Issue on article retrieval with .filter function is worked on and article retrieval from mongodb is applied with .find function 2:00:00
 
