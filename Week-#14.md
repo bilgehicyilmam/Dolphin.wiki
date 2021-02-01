@@ -25,7 +25,11 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 60 hours
+* Fixed the navigation issue of the graphical visualizations 10:00:00
+* Fixed the navigation issue between dimensional search and the basic search result page 7:00:00
+* Search term placeholder with value is applied through requests on basic search : 02:00:00
+* Finalized with team integration and issues, documentation and final repo preperation: 41:00:00
 
 ### Team Effort
 
