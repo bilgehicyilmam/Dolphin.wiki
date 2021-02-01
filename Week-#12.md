@@ -19,8 +19,10 @@
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration: 
-
+##### Total Duration: 16 h 48 min
+* #69 Use IRI for @id 03:18:21
+* api server 11:00:00
+* url dispatcher, django url 02:30:00
 
 
 
