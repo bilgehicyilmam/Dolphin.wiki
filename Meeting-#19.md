@@ -20,3 +20,8 @@
 * Action: Fix Summary Table Bugs
 * Due Date : 15/01/2021
 * Assignee : Bilge Hicyilmam
+
+### Action Item 3
+* Action:  Create annotations for 86000 articles
+* Due Date : 15/01/2021
+* Assignee : Hasan Gökçe
