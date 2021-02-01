@@ -1,5 +1,3 @@
-# Declaration of Authentic Work
-
 
 ### Bilge Hiçyılmam
 
