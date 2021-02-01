@@ -20,5 +20,7 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 10 hours
+* Tried to fix faceted search problem with forms.py 5:00:00
+* Worked on article retrieval with regex. 5:00:00
 
