@@ -29,5 +29,6 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
-
+##### Total Duration: 14 hours
+* Started working on regex to search articles with processed data. 12:00:00
+* Worked on frontend of basic search 2:00:00
