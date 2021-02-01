@@ -28,7 +28,10 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 16 hours
+* Created basic search page and retrieved articles. 08:00:00
+* Pagination problem is worked on. 08:00:00
+
 
 
 
