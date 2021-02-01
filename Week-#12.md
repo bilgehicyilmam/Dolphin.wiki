@@ -28,5 +28,6 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
-
+##### Total Duration: 14 hours
+* Continued working on Faceted search issues 07:00:00
+* Worked on JSON format issue of article keywords and authors. 07.00:00 
