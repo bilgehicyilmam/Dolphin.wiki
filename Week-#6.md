@@ -29,8 +29,11 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
-
+##### Total Duration: 10 hours
+* We worked on initializing the MongoDB database. 1:00:00
+* We worked on initiating the Django project together. 00:30:00
+* We worked on annotating articles and searching ontologies. 00:30:00
+* Tested article retrieval and checked ontologies. 08:00:00
 
 
 
