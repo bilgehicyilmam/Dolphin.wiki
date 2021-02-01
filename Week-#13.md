@@ -27,5 +27,9 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 25 hours
+* Applied synonym search from ontology to basic search. 5:00:00
+* Applied word boundary, word removal and window size on query terms. 10:00:00
+* Filtered search issues are fixed and filtered search by date and location of the affiliation of the authors is applied. 10:00:00
+
 
