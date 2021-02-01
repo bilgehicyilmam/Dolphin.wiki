@@ -23,7 +23,8 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration:
+##### Total Duration: 18 hours
+* Basic search is finalized: 18:00:00
 
 
 
