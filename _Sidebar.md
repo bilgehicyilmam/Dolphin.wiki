@@ -18,6 +18,8 @@
 
 > [4.3. Sequence Diagram](https://github.com/HBilge/Dolphin/wiki/Sequence-Diagram)
 
+[5. Pseudo Representation of a Sample Algorithm](https://github.com/HBilge/Dolphin/wiki/Pseudo-Representation-of-Algorithms)
+
 ### :earth_asia: Research
 
 [1. GIT as a Version Control System](https://github.com/HBilge/Group1/wiki/Git-as-a-Version-Control-System)
