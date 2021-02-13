@@ -18,10 +18,13 @@
 
 
 <u>**Hasan Gökçe**</u>
-##### Total Duration:
-
-
-
+##### Total Duration: 47 h 40 min
+* a deployment test 02:10:00
+* annotation popup 04:10:00
+* api, express, annotation server updates 13:20:00
+* css updates, heroku, documentation 11:00:00
+* documentation 13:00:00
+* swagger documentation 04:00:00
 
 
 <u>**Kerem Mert Aksoy**</u>
