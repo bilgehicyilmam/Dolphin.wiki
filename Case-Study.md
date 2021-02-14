@@ -27,4 +27,8 @@
 
 ![image](https://user-images.githubusercontent.com/61224886/107887972-e2cf4780-6f1a-11eb-9753-02cee703f511.png)
 
-# Case #2 Search with childs
+# Case #2 Search with child
+
+![image](https://user-images.githubusercontent.com/61224886/107888044-5ec98f80-6f1b-11eb-99f7-afed30f0a02b.png)
+
+![image](https://user-images.githubusercontent.com/61224886/107888065-8882b680-6f1b-11eb-9094-54aac3126d08.png)
