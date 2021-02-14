@@ -34,17 +34,21 @@ If the user clicks on the number of the "lung" result, s/he is navigated to the 
 
 ![image](https://user-images.githubusercontent.com/61224886/107887936-b3b8d600-6f1a-11eb-9de0-4c766896a1ac.png)
 
+The user can see the articles that are retrieved because of both "query" and "synonym" as below. The query term is "lung", and the synonym term is "ILD". (This example is available in "lung, woman" combination - the first page)
 
+![image](https://user-images.githubusercontent.com/61224886/107889202-fdf18580-6f21-11eb-8017-8c37092b11e9.png)
 
-To be able to see the articles that are retrieved from the database because of "synonyms", the user should be able to click on "Last" button on the bottom of the page, and check the term "synonym" on the top of the articles. 
+To be able to see the articles that are retrieved from the database because of "synonyms", the user should be able to click on "Last" button on the bottom of the page, and check the term "synonym" on the top of the articles. The query term is "lung", and the synonym term is "ILD".
 
 ![image](https://user-images.githubusercontent.com/61224886/107887972-e2cf4780-6f1a-11eb-9753-02cee703f511.png)
+
+On the other hand, the user can see the article details by clicking on PubmedId, and see the annotated medical terms as well.
 
 ![image](https://user-images.githubusercontent.com/61224886/107888065-8882b680-6f1b-11eb-9094-54aac3126d08.png)
 
 # Case #2 Search with child
 
-When the user enters "organ" as the main query term into the search field, 2115 articles are loaded as below. Firstly, the articles that are retrieved because of the query term "organ" are loaded. After that, the articles that are retrieved because of child terms "brain", "gland" are loaded. If the user clicks on "Last" button, s/he can see the articles that are retrieved from the database due to "child" terms. The user can see if the article is loaded because of query term, synonym term or child term. "child", "query", "synonym" terms are visible on the top of the articles showing the article is retrieved because of the that query terms. 
+When the user enters "organ" as the main query term into the search field, 2115 articles are loaded as below. Firstly, the articles that are retrieved because of the query term "organ" are loaded. After that, the articles that are retrieved because of child terms "brain", "gland" are loaded. If the user clicks on "Last" button, s/he can see the articles that are retrieved from the database due to "child" terms. The user can see if the article is loaded because of query term, synonym term or child term. "child", "query", "synonym" terms are visible on the top of the articles showing the article is retrieved because of the that query terms. In the examples below, the query term is "organ", and child term is "gland".
 
 ![image](https://user-images.githubusercontent.com/61224886/107888290-6d647680-6f1c-11eb-8c4a-c43a3006b172.png)
 ![image](https://user-images.githubusercontent.com/61224886/107888548-f92ad280-6f1d-11eb-9865-82586301a224.png)
