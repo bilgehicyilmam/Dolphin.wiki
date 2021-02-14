@@ -20,6 +20,12 @@
 
 [5. Pseudo Representation of a Sample Algorithm](https://github.com/HBilge/Dolphin/wiki/Pseudo-Representation-of-Algorithms)
 
+[6. Milestone Report ](https://github.com/HBilge/Dolphin/wiki/Milestone-Report)
+
+[7. Case Study ](https://github.com/HBilge/Dolphin/wiki/Case-Study)
+
+
+
 ### :earth_asia: Research
 
 [1. GIT as a Version Control System](https://github.com/HBilge/Group1/wiki/Git-as-a-Version-Control-System)
