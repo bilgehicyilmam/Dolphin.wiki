@@ -1,5 +1,5 @@
 
-# Dimensional search
+# Case #1 Dimensional search
 
 ## Search keywords
 
@@ -26,3 +26,5 @@
 ![image](https://user-images.githubusercontent.com/61224886/107887936-b3b8d600-6f1a-11eb-9de0-4c766896a1ac.png)
 
 ![image](https://user-images.githubusercontent.com/61224886/107887972-e2cf4780-6f1a-11eb-9753-02cee703f511.png)
+
+# Case #2 Search with childs
