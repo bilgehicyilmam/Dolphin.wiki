@@ -27,8 +27,17 @@
 
 ![image](https://user-images.githubusercontent.com/61224886/107887972-e2cf4780-6f1a-11eb-9753-02cee703f511.png)
 
+![image](https://user-images.githubusercontent.com/61224886/107888065-8882b680-6f1b-11eb-9094-54aac3126d08.png)
+
 # Case #2 Search with child
 
-![image](https://user-images.githubusercontent.com/61224886/107888044-5ec98f80-6f1b-11eb-99f7-afed30f0a02b.png)
+When the user enters "organ" as the main query term into the search field, 2115 articles are loaded as below. Firstly, the articles that are retrieved because of the query term "organ" are loaded. After that, the articles that are retrieved because of child terms "brain", "gland" are loaded. If the user clicks on "Last" button, s/he can see the articles that are retrieved from the database due to "child" terms. The user can see if the article is loaded because of query term, synonym term or child term. "child", "query", "synonym" terms are visible on the top of the articles showing the article is retrieved because of the that query terms. 
 
-![image](https://user-images.githubusercontent.com/61224886/107888065-8882b680-6f1b-11eb-9094-54aac3126d08.png)
+![image](https://user-images.githubusercontent.com/61224886/107888290-6d647680-6f1c-11eb-8c4a-c43a3006b172.png)
+![image](https://user-images.githubusercontent.com/61224886/107888548-f92ad280-6f1d-11eb-9865-82586301a224.png)
+![image](https://user-images.githubusercontent.com/61224886/107888044-5ec98f80-6f1b-11eb-99f7-afed30f0a02b.png)
+![image](https://user-images.githubusercontent.com/61224886/107888563-13fd4700-6f1e-11eb-9ac6-115a847cea5e.png)
+![image](https://user-images.githubusercontent.com/61224886/107888565-1d86af00-6f1e-11eb-9896-16367fb53652.png)
+
+
+
