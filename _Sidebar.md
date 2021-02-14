@@ -87,5 +87,3 @@
 
 * [Declaration of Authentic Work](https://github.com/HBilge/Dolphin/wiki/Declaration-of-Authentic-Work)
 
-
-* [5. Pseudo Representation of a Sample Algorithm](https://github.com/HBilge/Dolphin/wiki/Pseudo-Representation-of-Algorithms)
