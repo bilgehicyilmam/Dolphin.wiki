@@ -1,6 +1,8 @@
 
 # Case #1 Dimensional search
 
+When the user enters the following search terms into the search fields, query table, a summary table, the synonym and children form is loaded into the page.
+
 ## Search keywords
 
 * Main query: lung
@@ -12,18 +14,29 @@
 
 ## Result 
 
+The user can see the query in the query table that she enters herself.
+
 ![](https://user-images.githubusercontent.com/61224886/107887774-83246c80-6f19-11eb-92aa-73fa6cc6cea1.png)
+
+The user can see the combinations of dimensions in the summary table. If s/he clicks on the numbers, s/he is navigated to these related articles.
 
 ![](https://user-images.githubusercontent.com/61224886/107887810-c8e13500-6f19-11eb-84a2-07083db34674.png)
 
+The synonym and children popup is loaded with these tables as well. The user can see the synonyms and children of these query terms in this form as below.
 
 ![image](https://user-images.githubusercontent.com/61224886/107887868-2c6b6280-6f1a-11eb-860d-302d9e143ed2.png)
 
 ![image](https://user-images.githubusercontent.com/61224886/107887877-3725f780-6f1a-11eb-8e36-40bc1c15889b.png)
 
+If the user clicks on the number of the "lung" result, s/he is navigated to the articles that include the word "lung". Firstly the date and country graphs are loaded. These graphs are clickable. For example, if the user clicks on Italy on the graph, s/he is navigated to articles that include "Italy" for their authors. On the other hand, if the user clicks on "2020-10", s/he is navigated to articles that are published in October.
+
 ![image](https://user-images.githubusercontent.com/61224886/107887924-9f74d900-6f1a-11eb-8826-792a61fa7376.png)
 
 ![image](https://user-images.githubusercontent.com/61224886/107887936-b3b8d600-6f1a-11eb-9de0-4c766896a1ac.png)
+
+
+
+To be able to see the articles that are retrieved from the database because of "synonyms", the user should be able to click on "Last" button on the bottom of the page, and check the term "synonym" on the top of the articles. 
 
 ![image](https://user-images.githubusercontent.com/61224886/107887972-e2cf4780-6f1a-11eb-9753-02cee703f511.png)
 
