@@ -1,5 +1,5 @@
 ## Basic Search:
-
+```
 
 
 for every splitted query term apply regex for each word of the splitted query term
@@ -22,6 +22,7 @@ if synonym and child is already on articles
       continue (dont add it to avoid duplicate articles)
 else 
       add found article to articles[]
+```
 
 ## Annotation Popup
 ```
