@@ -34,11 +34,11 @@ If the user clicks on the number of the "lung" result, s/he is navigated to the 
 
 ![image](https://user-images.githubusercontent.com/61224886/107887936-b3b8d600-6f1a-11eb-9de0-4c766896a1ac.png)
 
-The user can see the articles that are retrieved because of both "query" and "synonym" as below. The query term is "lung", and the synonym term is "ILD". (This example is available in "lung, woman" combination - the first page)
+Below the graphs, the user can see the articles that are retrieved because of both "query" and "synonym" as below. The query term is "lung", and the synonym term is "ILD". (This example is available in "lung, woman" combination - the first page)
 
 ![image](https://user-images.githubusercontent.com/61224886/107889202-fdf18580-6f21-11eb-8017-8c37092b11e9.png)
 
-To be able to see the articles that are retrieved from the database because of "synonyms", the user should be able to click on "Last" button on the bottom of the page, and check the term "synonym" on the top of the articles. The query term is "lung", and the synonym term is "ILD".
+To be able to see the articles that are retrieved from the database because of "synonyms", the user should be able to click on "Last" button on the bottom of the page, and check the term "synonym" on the top of the articles. The query term is "lung", and the synonym term is "ILD". The term ILD is found on the title of the article.
 
 ![image](https://user-images.githubusercontent.com/61224886/107887972-e2cf4780-6f1a-11eb-9753-02cee703f511.png)
 
