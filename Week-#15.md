@@ -28,8 +28,10 @@
 
 
 <u>**Kerem Mert Aksoy**</u>
-##### Total Duration: 
-
+##### Total Duration: 11 hours
+* I have worked on design of algorithm of adding tags into search results (query, child, synonym). - 4 hours
+* I have worked on issues with deployment of the system on AWS. - 4 hours
+* I have worked on documentations. - 3 hours
 
 ### Team Effort
 
